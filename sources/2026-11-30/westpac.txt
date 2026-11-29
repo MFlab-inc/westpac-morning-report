@@ -1,57 +1,57 @@
-29 September 2026
+30 November 2026
 MORNING REPORT
 Today's economic developments and market movements.
 Key themes Data snapshot
-Markets remained focused FX Last 24 hrs Current Change AUS Interest Rate Swaps Last Change
-on developments in the TWI 65.2 0.0% 30 day BBSY 4.57 0.02
-US-Iran conflict, with bond AUD/USD 0.7020 -0.1% 90 day BBSY 4.82 0.01
-yields ending higher despite AUD/JPY 110.48 0.0% 180 day BBSY 5.18 0.01
-a volatile flow of headlines AUD/GBP 0.5294 -0.1% 1 year swap 4.98 0.04
-through the session. AUD/NZD 1.2386 -0.1% 2 year swap 5.04 0.05
-AUD/EUR 0.6176 0.1% 3 year swap 5.05 0.05
-AUD/CNH 4.7113 -0.2% 4 year swap 5.06 0.05
-US equities came under
-AUD/SGD 0.8966 -0.1% 5 year swap 5.09 0.04
-pressure from higher yields
-AUD/HKD 5.5072 -0.1% 6 year swap 5.13 0.05
-particularly in rate sensitive
-AUD/CAD 0.9947 0.1% 7 year swap 5.18 0.05
-areas. Meanwhile European
-EUR/USD 1.1368 -0.2% 8 year swap 5.22 0.04
-markets were little changed
-USD/JPY 157.40 0.1% 9 year swap 5.26 0.04
-and Asian equities were
-USD Index 101.20 0.2% 10 year swap 5.30 0.04
-mostly weaker led by falls in
-the tech sector.
+Friday’s shortened post- FX Last 24 hrs Current Change AUS Interest Rate Swaps Last Change
+Thanksgiving session saw TWI 62.1 0.3% 30 day BBSY 4.85 -0.01
+equities rally with tech AUD/USD 0.6662 0.4% 90 day BBSY 4.98 0.00
+leading gains in the US and AUD/JPY 106.26 0.6% 180 day BBSY 5.26 0.00
+Asian markets extending its AUD/GBP 0.5083 0.4% 1 year swap 4.80 0.01
+advance. Chinese equities AUD/NZD 1.2184 0.4% 2 year swap 4.58 0.01
+were a standout, boosted AUD/EUR 0.6091 0.7% 3 year swap 4.49 0.01
+by signs that authorities will AUD/CNH 4.4346 0.3% 4 year swap 4.47 0.01
+expand the role of state- AUD/SGD 0.8598 0.4% 5 year swap 4.50 0.02
+backed funds in supporting AUD/HKD 5.2155 0.3% 6 year swap 4.55 0.02
+the market. AUD/CAD 0.9495 0.5% 7 year swap 4.60 0.03
+EUR/USD 1.0938 -0.3% 8 year swap 4.66 0.03
+Australian yields moved
+USD/JPY 159.52 0.2% 9 year swap 4.71 0.03
+higher alongside global
+USD Index 104.01 0.2% 10 year swap 4.76 0.03
+bonds, but the rates market
+remains largely unmoved by
 Equities Close Change Government Bond Yields Close Change
-S&P/ASX 200 8,680 0.2% Australia
-Attention shifts to today’s S&P 500 7,684 -0.8% 3 year bond 5.04 0.03
-RBA decision, with Japan Nikkei 65,878 -0.7% 10 year bond 5.42 0.05
-markets and economists Hang Seng 24,643 0.5% United States
-overwhelmingly expecting a Euro Stoxx 50 6,301 0.0% 3-month T Bill 4.05 -0.03
-further increase in the cash UK FTSE100 10,685 -0.1% 2 year bond 4.93 0.08
-rate. Focus will centre on the VIX Index 16.07 8.1% 10 year bond 5.24 0.08
-Governor’s commentary for Other (10 year yields)
-any near-term guidance. Commodities Current Change Germany 3.64 0.04
-CRB Index 414.23 -1.0% Japan 3.10 0.02
-Gold 4131.44 -3.9% UK 5.42 0.06
-Currency market moves were
-Copper 14413 -1.4%
-relatively modest, with the
-Oil (WTI futures) 93.30 1.0% Sydney Futures Exchange Current Change
-US dollar edging higher and
-Coal (coking) 266.50 0.6% 10 yr bond 5.46 0.02
-the Australian dollar slightly
-Coal (thermal) 146.00 1.6% 3 yr bond 5.07 0.01
-weaker.
-Iron Ore 94.75 -0.5% 3 mth bill rate 4.63 0.00
-ACCU 36.13 -4.3% SPI 200 8,721 0.0%
-Data as at 7:05am AEST. Change is from the previous trading day (excluding the SFE, which is the change during the night
-Oil prices finished higher after
-session). Source: Bloomberg.
-paring an earlier surge. Other
-commodities moved lower.
+the recent run of stronger
+S&P/ASX 200 8,834 0.8% Australia
+domestic data. Attention
+S&P 500 7,297 1.6% 3 year bond 4.51 0.02
+now turns to this week’s
+Japan Nikkei 58,711 2.1% 10 year bond 4.83 0.02
+Q3 national accounts, due
+Hang Seng 22,695 2.1% United States
+Wednesday.
+Euro Stoxx 50 6,089 1.2% 3-month T Bill 4.15 -0.01
+Commodities were mixed, UK FTSE100 10,699 0.8% 2 year bond 4.70 0.06
+with oil easing ahead of an VIX Index 23.81 -11.2% 10 year bond 4.93 0.08
+inconclusive OPEC+ meeting Other (10 year yields)
+on Sunday night, while gold Commodities Current Change Germany 3.27 0.02
+and copper posted solid CRB Index 372.00 0.9% Japan 2.64 0.01
+gains. Gold 3653.53 2.4% UK 5.19 0.04
+Copper 12251 3.2%
+Middle East tensions
+Oil (WTI futures) 83.08 -0.7% Sydney Futures Exchange Current Change
+remained elevated over the
+Coal (coking) 251.50 0.0% 10 yr bond 4.85 0.01
+weekend, with Houthi missile
+Coal (thermal) 150.65 -0.1% 3 yr bond 4.49 -0.01
+attacks targeting Saudi
+Iron Ore 90.60 -0.2% 3 mth bill rate 4.94 0.01
+Arabia, continued disruption
+ACCU 36.13 -4.3% SPI 200 8,884 0.5%
+through the Strait of Hormuz
+Data as at 7:00am AEDT. Change is from the previous trading day (excluding the SFE, which is the change during the night
+and further strikes in the Gulf session). Source: Bloomberg.
+of Oman.
 Past performance is not a reliable indicator of future performance. The forecasts given above are predictive in character. Whilst every effort has been taken to ensure that the assumptions on which the forecasts are based are reasonable,
 the forecasts may be affected by incorrect assumptions or by known or unknown risks and uncertainties. The results ultimately achieved may differ substantially from these forecasts.
 1
@@ -59,77 +59,77 @@ the forecasts may be affected by incorrect assumptions or by known or unknown ri
 TODAY’S INSIGHTS
 Today’s key data and events
 Neha Sharma
-Economist, Westpac Group Time Event Exp Prev
+Economist, Westpac Group
+Time Event Exp Prev
 P: +61 422 030 322
-14:30 AU RBA Policy Decision 29/09/2026 4.6% 4.4%
-E: neha.sharma1@westpac.com.au
-18:30 GB Net Mortgage Lending Aug £4.4b £4.3b
-Financial Markets 19:00 EZ Economic Confidence Sep 98.9pts 98.4pts
-Markets initially reacted to stalled US-Iran talks over the 19:00 EZ Consumer Confidence Sep Final -16.5pts -16.5pts
-weekend, with the bond selloff deepening as concerns about 23:00 US FHFA House Prices Jul 0.1% 0.0%
-the inflationary impact of a prolonged conflict weighed on
-23:00 US S&P/CS Home Price Index Jul 0.2% 0.2%
-sentiment. This saw the 10-year Treasury yield touch a 19-
-- CN Current Account Balance Q2 Final - US$195.1b
-year high. This tempered after Saudi Arabia restored around
-half the flows through its cross-country pipeline and reports 0:00 US Consumer Confidence Sep 89.2pts 89.4pts
-emerged that Trump is prepared to ease sanctions on Iran 0:00 US Jolts Job Openings Aug 7225k 7271k
-and release frozen assets in exchange for progress on nuclear
-Times are AEST. All data forecasts are m/m or q/q and seasonally adjusted unless otherwise
-issues. specified. Forecasts for Australian data are our forecasts and for other countries they are
-consensus forecasts.
-Domestically, all eyes today are on the RBA, with the central
-bank widely expected to raise the cash rate by 25bps to crude rising 1.0% to US$106/bbl after reaching an intraday
-4.60%, the highest level since November 2011. Markets will high of nearly US$109/bbl. WTI also gained 1.0% to
-be firmly focused on the Governor’s commentary for any signal US$93.3/bbl. Other commodities moved lower on the day
-on the likelihood of back-to-back hikes. owing to higher yields and a stronger US dollar, led by a 3.9%
-decline in gold, with copper and iron ore 1.4% and 0.5% lower
-• US equities came under pressure, led by rate sensitive parts respectively.
-of the market, as Treasury yields rose sharply, unwinding
-much of the previous week’s gains. The S&P 500 fell 0.8%,
+E: neha.sharma1@westpac.com.au 10:50 JP Industrial Production Oct Prel. 2.1% 2.0%
+11:00 AU MI Inflation Gauge Nov - 4.9%
+Financial Markets 11:00 NZ ANZ Business Confidence Nov - 52.5pts
+11:30 AU Business Indicators Q3 1.4% 1.8%
+• Risk appetite recovered in Friday’s shortened post-
+11:30 AU Inventories Q3 -0.3% -0.2%
+Thanksgiving session. The S&P 500 rose 1.6% and the Dow
+11:30 AU Private Sector Credit Oct 0.5% 0.6%
+gained 1.2%, capping their strongest weeks since April 2025
+and October 2022, respectively. Tech outperformed, with 11:30 AU Household Spending 0.3% 0.6%
+the Nasdaq up 2.3%. European equities also rallied, with the 12:30 CN Manufacturing PMI Nov 49.4pts 49.3pts
+Euro Stoxx 50 gaining 1.2% and the FTSE 100 up 0.8%. 12:30 CN Non-Manufacturing PMI Nov 49.6pts 49.7pts
+• Asian equities gained, with tech stocks extending the 20:30 GB Net Mortgage Lending Oct £3.4b £3.9b
+previous session’s gains. The Nikkei 225 rose 2.1% and 1:45 US Chicago PMI Nov 55pts 55.3pts
+the Kospi jumped 4.3%. Chinese equities also surged after
+2:30 US Dallas Fed Manufacturing Nov 10.4pts 13.4pts
+authorities pledged to expand the role of state-backed funds
+in supporting the market, with the CSI 300 gaining 4.2% in Times are AEDT. All data forecasts are m/m or q/q and seasonally adjusted unless otherwise
+specified. Forecasts for Australian data are our forecasts and for other countries they are
+its strongest session since late 2024 and the Hang Seng up consensus forecasts.
+2.1%. The ASX 200 rose for a second consecutive session,
+imports increased 6.1%. The capital goods balance has almost
+gaining 0.8%.
+tripled over the past year to a deficit of USD95.6bn on the
+• Treasuries sold off as the recovery in risk appetite reduced AI infrastructure buildout. The consumer goods balance
+haven demand. The 2-year yield rose 6bps to 4.70% and meanwhile has widened from USD28.7bn to USD38.7bn.
+the 10-year climbed around 8bps to 4.93%. Markets price
+around a 98% chance of a December rate hike, with close to US wholesale inventories grew 0.9% in October after a 0.8%
+three hikes expected by July 2027. European yields also rose, increase in September and against a 0.5% expectation. Retail
+with the 10-year Bund up 2bps to 3.27% and the 10-year inventories lifted 0.8% in October.
+gilt 4bps higher at 5.19%.
+Euro Area economic confidence edged down in November from
+• ACGB yields followed global yields higher, with the 3-year
+96.5 to 95.8.
+and 10-year both up 2bps to 4.51% and 4.83%, respectively.
+Despite the recent run of stronger Australian data, markets
+Over the weekend in the Middle East, Houthi forces launched
+continue to price no chance of a hike, with one full rate cut
+missile attacks targeting Riyadh and Saudi Arabia’s Eastern
+still priced by August 2027. A busy week for Australian data
+Province, which Saudi air defences intercepted. Iran’s army chief
+lies ahead, beginning with October private sector credit and
+stated the Strait of Hormuz would remain closed, and Iran’s
+household spending today. Further GDP partials are due
+state media reported a US drone struck an Iranian fishing boat
+today and tomorrow, ahead of the full Q3 national accounts
+near Hormuz. On Friday, the US military confirmed it had struck
+release on Wednesday (see our full preview here).
+and disabled the Palau-flagged M/V Pacific Archer in the Gulf
+• Currency moves were relatively modest. The USD edged of Oman after the vessel departed the Iranian port of Bandar
+higher, with the DXY up 0.2% to 104.01. AUD/USD gained Abbas and attempted to run the US naval blockade.
+0.4% to 0.6662, with the AUD strengthening across the
+major crosses. Elsewhere, EUR/USD fell 0.3% to 1.0938, S&P Global Ratings revised France’s credit outlook to negative
+while USD/JPY rose 0.2% to 159.52. from stable, affirming the A+ rating. Mounting public debt and
+political uncertainty were cited in the accompanying statement.
+• Oil futures closed lower on Friday, with Brent down
+1.2% to US$95.4/bbl and WTI falling 0.7% to US$83.1/
+bbl. OPEC+ members met on Sunday to determine next Domestic Data
+year’s production quotas but reportedly failed to reach an
+agreement, with reports suggesting current output targets The official result of the 2026 New Zealand General Election
+will effectively remain in place through the first quarter. was released on Friday, reflecting the counting of around an
+Gold futures rose 2.4% to US$3,653/oz, moving alongside additional 485,000 special votes (more than first estimated), as
+equities in recent months. Copper posted its strongest gain well as the recount and verification of votes initially counted on
+since April, climbing 3.2% to US$12,251/ton, while iron ore election night (see here for full analysis).
+rose 0.8%.
 International Data
-while the Dow Jones declined 0.7% and the Nasdaq lost
-0.9%. European markets were little changed, with the Euro
-The Dallas Fed Manufacturing gauge fell to 9.8pts in
-Stoxx 50 broadly flat and the FTSE 100 losing 0.1%.
-September from 11.6pts previously. While production and
-• Asian equities mostly traded lower to begin the week, with orders were up, expectations for the outlook deteriorated.
-tech stocks leading the declines. Trading resumed in Korea
-China’s industrial profits rose 15.7%ytd, missing consensus
-following the Chuseok holiday, with the Kospi falling 2.7%, its
-forecasts. Electronics demand has been firm, but domestic
-largest decline in two weeks. Elsewhere, Nikkei 225 lost 0.7%
-demand remained weak.
-and the CSI 300 extended its recent weakness, falling 2.2%.
-The Hang Seng gained 0.5%, while the ASX 200 rose 0.2% ECB President Lagarde pushed back on market bets for
-supported by strength in financials. rate hikes, noting that while oil prices had pushed inflation
-higher, they were not seeing signs of this becoming embedded
-• Markets navigated a volatile stream of headlines on the US-
-in higher wages. Lagarde went on to note that “we view a
-Iran conflict but US Treasury yields ultimately finished the
-measured response as appropriate to keep inflation in c heck”.
-session higher. Both the 2-year and the 10-year Treasury yield
-rose 8bps. The rise also followed hawkish commentary from
-Fed officials. Futures markets are pricing a 70% probability Local Data
-of an October hike, while a December move remains fully
-priced, taking the implied year-end fed funds rate to 4.26%. In Australia, the Final Budget Outcome for 2025–26 was
-Elsewhere, 10-year Bund and gilt yields rose 4bps and 6bps, released. The Australian Government general government
-respectively. sector recorded an underlying cash deficit of $22.3 billion
-(0.8% of GDP), a $6.0bn improvement on the 2026–27 Budget
-• In line with moves in global markets, Australian government
-estimate.
-bond yields ended higher, with the 3-year and 10-year yields
-up 3bps and 5bps respectively. However, futures pricing
-points to a reversal of these moves at open. Focus now shifts
-to today’s RBA policy decision. While swaps markets are
-assigning a 93% chance of a hike, Bloomberg’s economist
-survey points to even stronger conviction, with all 43
-respondents expecting the RBA to raise rates.
-• Moves in currency markets were largely modest. The US
-dollar gained, with the DXY up 0.2%. The AUD fell 0.1% to
-0.7020, with the euro also losing 0.2%. The yen posted a
-0.1% lift against the USD.
-• Oil prices ended higher but pared earlier gains, with Brent
+The US trade deficit widened in October from USD135.1bn
+to USD149.5bn. Exports gained 3.2% in the month, but
 Past performance is not a reliable indicator of future performance. The forecasts given above are predictive in character. Whilst every effort has been taken to ensure that the assumptions on which the forecasts are based are reasonable,
 the forecasts may be affected by incorrect assumptions or by known or unknown risks and uncertainties. The results ultimately achieved may differ substantially from these forecasts.
 WESTPAC ECONOMICS
