@@ -14,6 +14,8 @@ verify_report.py — 納品前の機械検証ゲート。結果は outputs/<date
      liveのみ）
   G12 画像の見出し・注目バッジ（report_dataのheadline・alertが空でないか、文字数が
      上限以内か、含まれる数値が原文に存在するか。数値の照合はliveのみ）
+  G13 通貨ペアの向き（↑↓→）が report.md見出し・post2・pairs_image の間で一致するか
+     （原文は使わない。G11が「判定対象外」にするペア・日も含めて照合する）
 情報記録（不合格にはしない）:
   X加重文字数（全角=2換算）… Xプレミアム運用のため上限警告なし
   I4 イベント表の作成 … 2026-11-26 以降、表の時刻は generate_report.py（event_times.py）が
@@ -326,6 +328,36 @@ def pairs_image_pair_dir(data: dict, pair: str):
     return None
 
 
+# G13: 通貨ペアの向き（↑↓→）が場所どうしで一致するか（原文は使わない）
+DIR_TO_ARROW = {v: k for k, v in ARROW_TO_DIR.items()}
+
+
+def pair_direction_conflicts(p2: str, md: str, data: dict) -> list:
+    """report.md「## 2」の見出し・post2・pairs_image の3か所で、同じペアの向きが
+    食い違っていないかを調べ、食い違いの説明を文字列のリストで返す（G13専用）。
+
+    G11 は原文の数値から向きを決められるペアだけを照合するため、GBP/USD の計算値が
+    小さい日（±GBP_CROSS_THRESHOLD 未満）や、直接記述も計算材料も無い日は、どこにも
+    照合されなかった。G13 は原文を使わず3か所どうしの一致だけを見るので、そうした日でも
+    食い違いを止められる。読めなかった場所・画像に載らないペア（None）は比べない。
+
+    実例（どちらも本文の計算結論は横ばい→、G11 は GBP/USD を判定対象外としてPASS）:
+      - 2026-11-27: GBP/USD 見出し「上昇（↑）」・post2「→」
+      - 2026-11-30: GBP/USD 見出し「下落（↓）」・post2「→」
+    """
+    out = []
+    for pair in PAIR_TAG:   # 投稿2の並び順（USD/JPY → … → GBP/USD）
+        found = [(loc, d) for loc, d in (
+            ("report.mdの見出し", report_md_pair_dir(md, pair)),
+            ("post2", post2_pair_dir(p2, pair)),
+            ("pairs_image", pairs_image_pair_dir(data, pair)),
+        ) if d is not None]
+        if len({d for _, d in found}) > 1:
+            out.append(f"{pair}: " + "・".join(
+                f"{loc}={DIR_TO_ARROW.get(d, d)}" for loc, d in found))
+    return out
+
+
 # G12: 画像の見出し・注目バッジ
 # プロンプトの上限は見出し14文字・バッジ12文字。ここでは画像が崩れずに描ける
 # 上限（見出しは文字を縮めて1行に収まる18文字、バッジは14文字）を超えたときだけ
@@ -533,6 +565,11 @@ def main():
          f"見出し{len(str(data.get('headline')).strip())}文字・"
          f"バッジ{len(str(data.get('alert')).strip())}文字"
          + ("（数値は原文と照合済み）" if src_text12 is not None else "（数値の照合はliveのみ）"))
+
+    # G13 通貨ペアの向き（↑↓→）が見出し・post2・pairs_image の間で一致するか（原文は使わない）
+    conflicts13 = pair_direction_conflicts(p2, md, data)
+    gate("G13", "通貨ペアの向きの一致（見出し・投稿2・画像）", not conflicts13,
+         "; ".join(conflicts13) if conflicts13 else "食い違いなし")
 
     # 情報: X加重文字数（Xプレミアム運用のため280字は制約にならず、上限警告は表示しない）
     for name, txt in (("post1", p1), ("post2", p2)):
