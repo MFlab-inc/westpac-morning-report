@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 test_verify_report.py — G9（イベント時刻JST換算チェック）・G11（通貨ペア方向感照合）
-のregex回帰テストと、G12（画像の見出し・注目バッジ）のテスト。
+のregex回帰テストと、G12（画像の見出し・注目バッジ）・G13（向きの場所どうしの一致）のテスト。
 
 実行: python3 -I tests/test_verify_report.py
 （pytest等の追加依存を避け、標準ライブラリのunittestのみを使う）
@@ -17,6 +17,8 @@ test_verify_report.py — G9（イベント時刻JST換算チェック）・G11�
   - 2026-11-12: GBP/USDの向きを、AUD/USD -0.2%・AUD/GBP +0.3%から
     「AUD/USDの変化−AUD/GBPの変化」ではなく逆向きに計算し、本来下落
     （約-0.5%）のところを上昇と判定していた。G1〜G10では検出できなかった。
+  - 2026-11-27・11-30: GBP/USDのreport.md見出しだけが本文の計算結論（横ばい）・post2（→）と
+    違う向き（↑・↓）だった。計算値が小さくG11は判定対象外としてPASS。G13で検出する。
 """
 import json
 import os
@@ -252,6 +254,59 @@ class G11RealDataRegressionTest(unittest.TestCase):
     def test_2026_10_19_passes(self):
         mismatches = self._mismatches("2026-10-19")
         self.assertEqual(mismatches, [], f"2026-10-19は全ペア一致するはず: {mismatches}")
+
+
+class G13PairDirectionConsistencyTest(unittest.TestCase):
+    """G13: 見出し・post2・pairs_image の向きが互いに一致するか（原文は使わない）"""
+
+    MD = ("### USD/JPY ― 上昇（↑）\n本文\n"
+          "### GBP/USD ― 下落（↓）\n計算の結果、横ばい（→）と判定する。\n")
+    P2 = "#USDJPY 159.52 ↑ ドル高・円安\n根拠：...\n#GBPUSD → 横ばい圏\n根拠：...\n"
+
+    def test_heading_differs_from_post2(self):
+        # 2026-11-30 と同じ形：見出しだけ↓、post2は→（G11は判定対象外でPASSしていた）
+        conflicts = vr.pair_direction_conflicts(self.P2, self.MD, {"pairs_image": []})
+        self.assertEqual(len(conflicts), 1)
+        self.assertIn("GBP/USD", conflicts[0])
+        self.assertIn("report.mdの見出し=↓", conflicts[0])
+        self.assertIn("post2=→", conflicts[0])
+
+    def test_all_agree(self):
+        md = self.MD.replace("下落（↓）", "横ばい（→）")
+        data = {"pairs_image": [{"pair": "USD/JPY", "dir": "up"}]}
+        self.assertEqual(vr.pair_direction_conflicts(self.P2, md, data), [])
+
+    def test_pairs_image_differs(self):
+        md = self.MD.replace("下落（↓）", "横ばい（→）")
+        data = {"pairs_image": [{"pair": "USD/JPY", "dir": "down"}]}
+        conflicts = vr.pair_direction_conflicts(self.P2, md, data)
+        self.assertEqual(len(conflicts), 1)
+        self.assertIn("pairs_image=↓", conflicts[0])
+
+    def test_missing_places_are_not_compared(self):
+        # 画像に載らないペア・読めない場所は比べない（1か所だけなら食い違いにならない）
+        self.assertEqual(vr.pair_direction_conflicts("", self.MD, {}), [])
+
+    def _real(self, date_str):
+        d = os.path.join(REPO_ROOT, "outputs", date_str)
+        paths = [os.path.join(d, n) for n in ("post2.txt", "report.md", "report_data.json")]
+        if not all(os.path.exists(p) for p in paths):
+            self.skipTest(f"{date_str} のデータがこの環境には存在しない")
+        p2, md = (open(p, encoding="utf-8").read() for p in paths[:2])
+        return vr.pair_direction_conflicts(p2, md, json.load(open(paths[2], encoding="utf-8")))
+
+    def test_real_2026_11_27_fails(self):
+        conflicts = self._real("2026-11-27")
+        self.assertEqual(len(conflicts), 1, conflicts)
+        self.assertTrue(conflicts[0].startswith("GBP/USD"), conflicts)
+
+    def test_real_2026_11_30_fails(self):
+        conflicts = self._real("2026-11-30")
+        self.assertEqual(len(conflicts), 1, conflicts)
+        self.assertTrue(conflicts[0].startswith("GBP/USD"), conflicts)
+
+    def test_real_2026_11_26_passes(self):
+        self.assertEqual(self._real("2026-11-26"), [])
 
 
 class G12ImageTextTest(unittest.TestCase):

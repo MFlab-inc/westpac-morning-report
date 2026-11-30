@@ -20,7 +20,7 @@ Manus用スキルからの主な変更点: ①チャートサイトは実サイ�
 4. **レポート画像描画** `scripts/render_image.py`
    - 2560×1440、紺×金、太いゴシック体（Noto Sans CJK JP Black／Bold）。2026-11-20に「案A2」へリニューアル
    - 上から: 大見出し（headline）＋補足2行（themes[0].desc）＋赤い注目バッジ（alert）／数値ボックス3つ（pairs_imageの3ペア。レート・変化率は原文の表からプログラムが読み取る）／そのほかの要点2つ（themes[1]・[2]）
-5. **機械検証** `scripts/verify_report.py`（G1〜G12）→ **Issue起票** `scripts/build_issue_body.py`
+5. **機械検証** `scripts/verify_report.py`（G1〜G13）→ **Issue起票** `scripts/build_issue_body.py`
 
 ## 厳守事項
 - 分析対象は **USD/JPY・AUD/USD・XAU/USD・EUR/USD・GBP/USD の5ペアのみ**（チャート画像に他ペアが写るのは可）
@@ -45,6 +45,7 @@ Manus用スキルからの主な変更点: ①チャートサイトは実サイ�
 | G10 | 投稿2に「未確認」を含めない |
 | G11 | 通貨ペアの方向感（↑↓→）が原文の数値と一致（post2・report.md見出し・pairs_image。サンプル実行時はSKIP） |
 | G12 | 画像の見出し・注目バッジが空でない・文字数が上限以内（見出し18字・バッジ14字）・含まれる数値が原文に存在（数値照合はliveのみ） |
+| G13 | 通貨ペアの向き（↑↓→）が report.md見出し・post2・pairs_image の間で一致（原文は使わない。G11が判定対象外にするGBP/USDの小さな動きの日も照合） |
 
 ## 運用モード
 - 方式A（現行）: Issueで検収 → ユーザーが手動でX投稿 → Close
