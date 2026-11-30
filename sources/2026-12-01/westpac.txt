@@ -1,145 +1,139 @@
-1 October 2026
+1 December 2026
 MORNING REPORT
 Today's economic developments and market movements.
 Key themes Data snapshot
-Markets were left balancing FX Last 24 hrs Current Change AUS Interest Rate Swaps Last Change
-signs of easing inflation TWI 64.7 -0.2% 30 day BBSY 4.59 0.02
-pressures against persistent AUD/USD 0.6950 -0.6% 90 day BBSY 4.82 0.00
-concerns around higher- AUD/JPY 109.39 -0.5% 180 day BBSY 5.17 -0.02
-for-longer interest rates, AUD/GBP 0.5237 -0.8% 1 year swap 4.91 -0.02
-producing a mixed and at AUD/NZD 1.2330 -0.4% 2 year swap 4.94 -0.01
-times volatile session across AUD/EUR 0.6134 -0.5% 3 year swap 4.95 -0.02
-asset classes. AUD/CNH 4.6626 -0.6% 4 year swap 4.97 -0.02
-AUD/SGD 0.8873 -0.6% 5 year swap 5.01 -0.02
-Softer-than-expected US
-AUD/HKD 5.4518 -0.6% 6 year swap 5.06 -0.02
-core PCE inflation initially
-AUD/CAD 0.9887 -0.3% 7 year swap 5.11 -0.02
-buoyed risk sentiment and
-EUR/USD 1.1332 -0.1% 8 year swap 5.16 -0.01
-tempered expectations of a
-USD/JPY 157.39 0.1% 9 year swap 5.21 -0.01
-back-to-back FOMC rate hike,
-USD Index 101.46 0.1% 10 year swap 5.26 -0.01
-though a late bout of selling
-pressure ultimately left US
+Tech shares extended FX Last 24 hrs Current Change AUS Interest Rate Swaps Last Change
+Friday’s gains, driving TWI 61.9 -0.3% 30 day BBSY 4.86 0.00
+equities higher in the US and AUD/USD 0.6612 -0.5% 90 day BBSY 4.97 0.00
+Asia as confidence in the AI AUD/JPY 105.46 -0.6% 180 day BBSY 5.26 0.00
+trade continued to recover. AUD/GBP 0.5070 -0.1% 1 year swap 4.80 0.00
+Korean equities led the rally AUD/NZD 1.2179 0.1% 2 year swap 4.58 0.00
+after authorities and financial AUD/EUR 0.6072 -0.1% 3 year swap 4.49 0.00
+institutions agreed to expand AUD/CNH 4.3981 -0.6% 4 year swap 4.47 0.00
+its market stabilisation fund. AUD/SGD 0.8532 -0.5% 5 year swap 4.50 0.00
+AUD/HKD 5.1780 -0.5% 6 year swap 4.55 0.00
+US Treasuries came under
+AUD/CAD 0.9440 -0.3% 7 year swap 4.60 -0.01
+pressure, particularly at
+EUR/USD 1.0888 -0.4% 8 year swap 4.65 0.00
+the front end, as stronger
+USD/JPY 159.50 0.0% 9 year swap 4.71 0.00
+equities and elevated oil kept
+USD Index 104.39 0.4% 10 year swap 4.75 0.00
+expectations of further Fed
+tightening intact. Markets
 Equities Close Change Government Bond Yields Close Change
-equities mixed and the USD
-S&P/ASX 200 8,789 0.9% Australia
-broadly unchanged.
-S&P 500 7,652 -0.3% 3 year bond 4.93 -0.04
-The US yield curve continues Japan Nikkei 66,754 1.9% 10 year bond 5.35 -0.02
-to steepen however, with Hang Seng 24,613 0.4% United States
-10Y and 30Y Treasury yields Euro Stoxx 50 6,269 -0.8% 3-month T Bill 4.01 -0.04
-pushing to fresh cycle highs UK FTSE100 10,606 -0.3% 2 year bond 4.89 0.01
-even as markets pared back VIX Index 16.34 1.9% 10 year bond 5.28 0.05
-the likelihood of another rate Other (10 year yields)
-hike in the near-term. Commodities Current Change Germany 3.59 -0.04
-CRB Index 410.25 0.2% Japan 3.07 -0.03
-Australia was also dealt
-Gold 4157.63 -0.6% UK 5.42 0.01
-a softer core inflation print
-Copper 14410 -0.2%
-yesterday, sparking a rally
-Oil (WTI futures) 90.42 1.2% Sydney Futures Exchange Current Change
-in the ASX 200 as markets
-Coal (coking) 261.00 -1.3% 10 yr bond 5.40 0.03
-scaled back the probability of
-Coal (thermal) 146.50 0.9% 3 yr bond 4.96 0.02
-a follow-up RBA rate hike in
-Iron Ore 93.40 -0.3% 3 mth bill rate 4.63 0.00
-November, seeing the Aussie
-ACCU 36.13 -4.3% SPI 200 8,765 -0.5%
-dollar continue to slip.
-Data as at 7:15am AEST. Change is from the previous trading day (excluding the SFE, which is the change during the night
-session). Source: Bloomberg.
+continue to price a hike next
+S&P/ASX 200 8,929 1.1% Australia
+week. ACGB yields were
+S&P 500 7,346 0.7% 3 year bond 4.51 0.00
+broadly steady, with RBA
+Japan Nikkei 60,071 2.3% 10 year bond 4.85 0.01
+pricing little changed.
+Hang Seng 22,902 0.9% United States
+The USD strengthened Euro Stoxx 50 6,092 0.0% 3-month T Bill 4.15 -0.01
+against most major UK FTSE100 10,695 0.0% 2 year bond 4.73 0.03
+currencies, with the AUD, VIX Index 22.08 -7.3% 10 year bond 4.93 0.00
+euro and sterling losing Other (10 year yields)
+ground, while the yen was Commodities Current Change Germany 3.25 -0.02
+unchanged. CRB Index 372.00 0.9% Japan 2.65 0.01
+Gold 3631.36 -0.6% UK 5.17 -0.02
+Commodities were mostly
+Copper 12094 -1.3%
+softer, with gold, copper and
+Oil (WTI futures) 82.52 -0.7% Sydney Futures Exchange Current Change
+iron ore declining and oil
+Coal (coking) 250.75 -0.3% 10 yr bond 4.83 -0.03
+mixed. Tensions around the
+Coal (thermal) 153.00 1.6% 3 yr bond 4.48 -0.02
+Strait of Hormuz remained
+Iron Ore 89.35 -0.2% 3 mth bill rate 4.93 0.00
+elevated following further
+ACCU 36.13 -4.3% SPI 200 8,942 0.0%
+military and shipping
+Data as at 7:00am AEDT. Change is from the previous trading day (excluding the SFE, which is the change during the night
+incidents. session). Source: Bloomberg.
 Past performance is not a reliable indicator of future performance. The forecasts given above are predictive in character. Whilst every effort has been taken to ensure that the assumptions on which the forecasts are based are reasonable,
 the forecasts may be affected by incorrect assumptions or by known or unknown risks and uncertainties. The results ultimately achieved may differ substantially from these forecasts.
 1
 
 TODAY’S INSIGHTS
 Today’s key data and events
-Ryan Wells
-Economist, Westpac Group Time Event Exp Prev
-P: +61 401 423 628
-7:45 NZ Building Permits Aug - -4.3%
-E: ryan.wells@westpac.com.au
-9:50 JP Tankan Large Manufacturers Q3 25pts 22pts
-Financial Markets 10:30 JP S&P Global Manufact. PMI Sep Final - 54.1pts
-11:30 AU Trade Balance Aug $2000m $1923m
-• Share markets in the US had a rather volatile finish to the
-16:00 GB Nationwide House Prices Sep 0.0% 0.2%
-month, with momentum earlier in the session buoyed by a
-18:00 EZ S&P Global Manufact. PMI Sep Final 52.7pts 52.7pts
-slightly better-than-expected inflation result, only for most of
-the gains to be erased in the last few minutes of trading upon 18:30 GB S&P Manufacturing PMI Sep Final 52pts 52pts
-a wave of selling pressure. The S&P 500 (–0.3%) and Dow 19:00 EZ Unemployment Rate Aug 6.4% 6.4%
-Jones (–0.9%) finished lower, but the NASDAQ still managed 22:30 US Initial Jobless Claims 26/09/2026 200k 197k
-to chalk up a gain (+0.2%).
-23:45 US S&P Manufacturing PMI Sep Final 57pts 57pts
-• European markets were meanwhile dealt higher inflation 0:00 US ISM Manufacturing Sep 54.9pts 54.6pts
-readings, and the Euro Stoxx 50 (–0.8%) and FTSE 100
-0:00 US Construction Spending Aug 0.0% -0.5%
-(–0.3%) both declined. Asian share markets were more
-positive: Tokyo bouncing back after recent declines (+1.9%), Times are AEST. All data forecasts are m/m or q/q and seasonally adjusted unless otherwise
+Neha Sharma
+Economist, Westpac Group
+Time Event Exp Prev
+P: +61 422 030 322
+E: neha.sharma1@westpac.com.au 10:30 JP Job-to-Applicant Oct 120.0% 120.0%
+11:30 AU Current Account Balance Q3 -$25b -$27.2b
+Financial Markets 11:30 AU Dwelling Approvals Oct -3.6% 5.1%
+11:30 JP S&P Global Manufacturing PMI Nov F - 53.7pts
+• US equities extended their gains, with the S&P 500 up 0.7%,
+12:45 CN RatingDog Manufacturing PMI Nov 51.5pts 52pts
+the Dow 0.3% higher and the Nasdaq outperforming with
+18:00 GB Nationwide House Prices Nov -0.2% 0.0%
+a 1.3% rise. Nvidia CEO Jensen Huang faces Congressional
+hearings this week as the company overhauls its national 20:00 EZ S&P Global Manufacturing PMI Nov F 52.9pts 52.9pts
+security and export controls. European equities opened higher 20:30 GB S&P Manufacturing PMI Nov F 52.7pts 52.7pts
+but gave back gains through the session, with the Euro Stoxx 21:00 EZ HICP Nov Prel. 3.8% 4.0%
+50 and FTSE 100 closing flat.
+1:45 US S&P Manufacturing PMI Nov F 54.5pts 54.5pts
+• In Asia, confidence in the AI trade continued to rebuild 2:00 US Jolts Job Openings Oct 7450k 7523k
+following the volatility earlier in the month, helping equities
+2:00 US ISM Manufacturing Nov 55pts 55.5pts
+extend their rally to a third session. The Nikkei 225 gained
+2:00 US Construction Spending Oct 0.8% -1.9%
+2.3%, while the Kospi led with a 6.2% surge after authorities
+and financial institutions agreed to expand a US$8bn market Times are AEDT. All data forecasts are m/m or q/q and seasonally adjusted unless otherwise
 specified. Forecasts for Australian data are our forecasts and for other countries they are
-while Hong Kong (+0.4%) and Shanghai (+0.3%) gather consensus forecasts.
-momentum as Chinese authorities start to announce targeted
-stimulus measures. The ASX 200 bounced 0.9% on softer International Data
-inflation data yesterday, but following the action overnight,
-futures markets are pointing to a weaker open this morning. In the US, the PCE deflator – the Fed’s preferred measure of
-consumer inflation – came in slightly better than expected on a
-• Treasuries were initially supported by a better core inflation
-‘core’ basis, rising 0.2% in August, while the headline measure
-reading at the shorter end, the 2Y yield dipping lower intraday
-rose 0.3%. Earlier estimates were also revised lower, seeing
-before giving back the move, finishing 1bp higher at 4.89%.
-annual core PCE inflation held steady at 3.0%yr (vs. 3.3%yr
-This built on dovish comments from the FOMC’s Williams
-pre-revision). Meanwhile, nominal personal spending bounced
-yesterday, dialling back expectations of a back-to-back rate
-0.9% as expected, despite a downside surprise on personal
-hike, with October down from a 70% chance on Monday to
-income, up only 0.2% in the month. Q2 GDP was also revised
-37% chance today, though 3-4 rate hikes through to 2027 is
-up in its final estimate, from an annualised pace of 1.5% to
-still the market’s expectation.
-2.2%, largely owing to stronger personal consumption.
-• A much stronger wave of selling pressure at the longer end
-In China, the September PMIs showcased an improvement
-saw the US 10Y and 30Y yields rise 5bps and 6bps to 5.28%
-in activity. Official NBS PMIs had manufacturing steady at
-and 5.63% respectively, both fresh highs for this cycle. Moves
-50.1, while non-manufacturing lifted from 49.2 to 50.2. The
-were disparate across the globe though: 10Y Gilts up 2bps,
-export-oriented RatingDog PMIs reported a small lift in both
-10Y Bunds down 4bps, 10Y JGBs down 3bps.
-manufacturing and services activity. These results come as
-• ACGB yields were more-or-less steady: rising during local authorities announce targeted stimulus measures, including
-trading yesterday but giving back these moves in futures cuts to the Pledged Supplementary Lending rate, expanding
-trading overnight. Following a slight downside surprise on infrastructure financing, and mortgage interest subsidies
-inflation figures yesterday, near-term pricing for the RBA
-In Japan, August’s industrial production surprised to the
-has recalibrated, with a follow-up rate hike in November
-downside with a 1.7% decline, Given the decline was driven
-now seen as a circa 25% chance versus a circa 40% chance
-by earthquake disruptions, a rebound next month is likely.
-previously.
-• The USD traded a fairly wide range overnight given the Local Data
-inflation data and the sudden moves across markets, though
-the DXY ultimately finished broadly steady, up just 0.1% In Australia, the August CPI was spot on Westpac’s forecast,
-to 101.5. The Euro and Yen both edged lower versus the with headline inflation up 0.4%mth/4.0%yr and trimmed mean
-greenback, while the Sterling posted a 0.2% rise. The Aussie inflation up 0.2%mth/3.6%yr, though the latter was slightly
-dollar stood out, falling 0.6% to be a shade lower than below market expectations. These figures are consistent with
-USD0.695. Westpac’s forecast for a 0.9%qtr/3.6%yr lift in Q3 trimmed
-mean inflation (see here).
-• Crude oil markets were quieter overnight, with Brent rising
-just 0.9% to US$103.5/bbl, holding within recent ranges. LME Meanwhile, dwelling approvals fell 6.1% in August. Volatility
-copper gave back yesterday’s small gain, down 0.2% back to in private units was again the chief culprit, while private
-US$14,410/mt. Gold prices also fell 0.6% to just under the detached houses continued to trend steadily higher (see here).
-US$4,160/oz mark, following on from the pare-back in rate Similarly, August’s private sector credit detail provided mixed
-hike expectations following softer US inflation data. messages: steadiness in owner-occupier credit growth, but a
-sharp deceleration in investor credit growth (see here).
+stabilisation fund in response to heightened volatility. Chinese
+consensus forecasts.
+equities also advanced as factory activity contracted for a
+second consecutive month, with the CSI 300 up 1.3%. The The US military destroyed an Iranian sea drone attempting to
+Hang Seng gained 0.9%, meanwhile, the ASX 200 joined the lay mines in the Strait of Hormuz, while UK Maritime Trade
+broader global rally, rising 1.1% with miners leading gains. Operations reported a tanker was struck by a projectile during an
+outbound transit of the strait on 28 November.
+• US Treasuries came under pressure as stronger equities and
+elevated oil kept expectations of further Fed tightening intact. Spain’s conservative People’s Party and far-right Vox won
+The 2-year yield climbed as much as 7bps before ending Sunday’s general election with a combined 186 seats —
+3bps higher, while the 10-year held broadly steady at 4.93%. comfortably above the 176 needed for a majority — paving the
+Markets continue to price a Fed hike next week, with three way for the first far-right party in government since the Franco
+hikes now priced by mid-2027. European yields diverged, with era. Prime Minister Pedro Sánchez resigned as leader of the
+the 10-year bund and gilt both down 2bps. Socialist Party; Spanish bond spreads tightened on the result.
+• ACGB yields were broadly steady, with the 3-year unchanged BOJ Governor Ueda said that the central bank will “thoroughly
+at 4.51% and the 10-year up 1bp to 4.85%. Rate expectations analyse developments in economic activity and prices as well
+were similarly little changed, with markets pricing only a 2% as financial conditions and make policy decisions as appropriate
+chance of a December RBA cut and a full cut by August 2027. at each [monetary policy meeting], including the next meeting,”
+reinforcing expectations of a December rate hike. Ueda also said
+• The USD strengthened, with the DXY up 0.4% to 104.39.
+upside inflation risks remain high and the bank needs to stay
+AUD/USD fell 0.5% to 0.6612, with the AUD generally weaker
+vigilant against them.
+across the major crosses. The euro and sterling were 0.4%
+lower against the USD, while the yen was unchanged. ECB President Lagarde noted that with “uncertainty still
+elevated, a measured approach to policy decisions remains
+• Commodities were mostly lower. Gold, copper and iron ore
+appropriate”, adding inflation risks remain skewed to the upside
+fell 0.6%, 1.3% and 0.2%, respectively. In oil markets, WTI
+and the ECB is “not pre-committing to any particular rate path”.
+was 0.7% lower to US$82.5/bbl, while Brent rose 0.2% to
+US$95.7/bbl.
+Domestic Data
+International Data
+In Australia, growth in private sector credit printed 0.4%mth
+in October. This saw annual credit growth slow from 8.4%yr to
+The US’ MNI Chicago PMI improved from 55.3 to 57.4 in
+8.1%yr. Business credit growth was the key downside surprise,
+November. The Dallas Fed manufacturing activity index
+slowing to 0.6%mth. As expected, investor credit growth
+meanwhile fell from 13.4 to 6.8 in the month.
+remained sluggish, with signs that owner-occupier is also starting
+China’s NBS PMI was essentially unchanged in November to turn (see here). Meanwhile, the monthly household spending
+at 49.4, as was the services PMI at 49.7. For manufacturers, indicator edged 0.1%mth higher in October, seeing annual
+output improved to 50.5 while new orders and employment growth ease to 5.4%yr, its weakest pace since May. Growth
+held still. Amongst service firms, new orders strengthened, but continues to be driven by non-discretionary segments (see here).
+employment ticked down. Domestic demand remains weak and Finally, private non-farm business inventories unexpectedly
+fragile; the economy is clearly in need of pro-active stimulus in increased 0.4% in the September quarter, driven by a smaller-
+scale. than-expected decline in consumer-facing industries (see here).
 Past performance is not a reliable indicator of future performance. The forecasts given above are predictive in character. Whilst every effort has been taken to ensure that the assumptions on which the forecasts are based are reasonable,
 the forecasts may be affected by incorrect assumptions or by known or unknown risks and uncertainties. The results ultimately achieved may differ substantially from these forecasts.
 WESTPAC ECONOMICS
