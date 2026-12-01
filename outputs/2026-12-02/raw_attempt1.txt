@@ -1,0 +1,335 @@
+I'll work through this systematically before outputting.
+
+**Step 1: Extract key data from the original text**
+
+FX rates:
+- AUD/USD: 0.6630, +0.3%
+- AUD/JPY: 106.61, +1.0%
+- AUD/GBP: 0.5093, +0.5%
+- EUR/USD: 1.0865, -0.2%
+- USD/JPY: 160.79, +0.7%
+- USD Index: 104.70, +0.3%
+
+**Direction analysis for 5 pairs:**
+
+1. **USD/JPY**: 160.79, +0.7% → UP (↑) 円安進行
+2. **AUD/USD**: 0.6630, +0.3% → UP (↑) 豪ドル上昇
+3. **XAU/USD**: Gold 3615.24, -0.3% → DOWN (↓) 金小幅下落
+4. **EUR/USD**: 1.0865, -0.2% → DOWN (↓) ユーロ下落
+5. **GBP/USD**: Original text says "Sterling (–0.2%) also both weakened" → DOWN (↓) ポンド下落
+
+GBP/USD: Direct statement "Sterling (–0.2%)" → use this directly. No need for cross calculation.
+
+**Step 2: International Data section check**
+
+International Data contains:
+1. ISM製造業指数 (November, 55.4, unchanged)
+2. JOLTS求人件数 (October, 7.5mn→7.7mn)
+3. 建設支出 (October, +1.7%)
+4. 欧州CPI (November, -0.6%, annual 4.0%→3.7%, core 2.6%→2.4%)
+
+That's 4 items to cover in ## 1.
+
+**Step 3: Events table**
+
+From "Today's key data and events":
+- 8:45 NZ Building Permits Oct - -7.9%
+- 8:45 NZ Terms Of Trade Q3 3.6% -9.0%
+- 11:30 AU GDP Q3 0.5% 0.4%
+- 11:30 AU GDP Q3 2.1% 2.1% (annual)
+- 21:00 EZ Unemployment Rate Oct 6.5% 6.5%
+- 0:15 US ADP Employment Change Nov 80k 86k
+
+**Step 4: Themes**
+
+Theme 1: 株式市場の広範な上昇（AI関連・米データ好調）
+Theme 2: 米国経済指標（ISM製造業・JOLTS・建設支出）
+Theme 3: 豪州GDP予測上方修正・RBA総裁発言
+
+**Step 5: pairs_image - select 3 most important**
+USD/JPY (JPY160突破), AUD/USD (豪GDP注目), XAU/USD (金小幅下落)
+
+**Step 6: headline & alert**
+- headline: 「株高・米金利上昇」(8文字) ✓
+- alert: 「JPY160円突破」(8文字) ✓
+
+**Step 7: Self-check on directions**
+
+USD/JPY: +0.7% → UP ↑ 円安進行 ✓
+AUD/USD: +0.3% → UP ↑ 豪ドル上昇 ✓
+XAU/USD: -0.3% → DOWN ↓ 金小幅下落 ✓
+EUR/USD: -0.2% → DOWN ↓ ユーロ下落 ✓
+GBP/USD: -0.2% (direct) → DOWN ↓ ポンド下落 ✓
+
+All consistent across report_md, pairs_image, post2.
+
+**Step 8: Check causal language**
+- Gold: "edged slightly lower, down 0.3% to around US$3,615/oz against the backdrop of higher real yields" →原文が明示的に "against the backdrop of higher real yields" と記載 → 使用可
+- Oil: "fears over near-term supply grew amid ongoing tanker attacks" → 原文明示
+- USD/JPY: "The move was felt more heavily in the JPY, which weakened 0.7% against the greenback" → 原文明示
+- Sterling: "The Euro (–0.2%) and Sterling (–0.2%) also both weakened" → 理由は原文に明示なし（DXYの上昇と並記のみ）→ 因果断定しない
+
+**Step 9: Check billion conversions** - No billion figures in key data.
+
+**Step 10: Check post1/post2 for US$ and /oz etc.**
+Must use 「ドル」 format.
+
+**Step 11: Check themes icons - all different**
+Theme 1: market, Theme 2: percent, Theme 3: bank → all different ✓
+
+**Step 12: Check reason lengths (42 chars)**
+Need to verify each.
+
+**Step 13: headline 14 chars, alert 12 chars**
+- headline: 「株高・米金利上昇」= 8文字 ✓
+- alert: 「JPY160円突破」= 8文字 ✓
+
+Let me reconsider headline to be more informative within 14 chars:
+「AI株高・米金利急騰」= 9文字 ✓
+
+Alert: 「ドル円160円突破」= 9文字 ✓
+
+**Step 14: Westpac Q3 GDP forecast**
+"Westpac revised up its Q3 GDP forecast yesterday to 0.8%qtr, 2.5%yr"
+
+**Step 15: RBA Governor Bullock** - 原文に "RBA Governor Bullock" → バロック総裁 → 正式日本語表記は「ブロック総裁」
+
+**Step 16: Check ISM value**
+"ISM manufacturing index was essentially unchanged in November at 55.4" - note this says "essentially unchanged" but doesn't give previous value explicitly. I should not infer the previous value.
+
+**Step 17: Construction spending**
+"rising 1.7% in the month after a revised 1.2% decline in September (previously –1.9%)"
+
+**Step 18: JOLTS**
+"JOLTS job openings rose from 7.5mn to 7.7mn in October, lifting the job opening rate from 4.5% to 4.6%. The quit rate meanwhile edged down to 2.1% and the layoff rate was unchanged at 1.0%."
+
+**Step 19: European CPI**
+"CPI fell 0.6% in November, decelerating annual inflation from 4.0%yr to 3.7%yr. Core inflation slowed from 2.6%yr to 2.4%yr, better than expectations."
+
+Core CPI was "better than expectations" → 予想を上回る改善（下振れ）
+
+**Step 20: Brent oil**
+"After closing around US$96/bbl on Monday, Brent started trading significantly lower on Tuesday, closer to US$91/bbl... almost fully retraced... with Brent now back up around US$94.6/bbl"
+
+WTI futures: 86.24, +4.7%
+
+**Step 21: Check post1 format**
+- No URLs
+- No US$ or /bbl /oz /mt
+- → lines: 1 fact each
+
+**Step 22: Events - src_time as in original**
+8:45, 8:45, 11:30, 11:30, 21:00, 0:15
+
+**Step 23: pairs_image reason 42 chars check**
+
+USD/JPY: "円は対ドルで0.7%下落、USD/JPYは160.79。DXY+0.3%、米10年債利回り+10bp。" 
+Count: 円は対ドルで0.7%下落、USD/JPYは160.79。DXY+0.3%、米10年債利回り+10bp。= let me count carefully
+円(1)は(2)対(3)ド(4)ル(5)で(6)0(7).(8)7(9)%(10)下(11)落(12)、(13)U(14)S(15)D(16)/(17)J(18)P(19)Y(20)は(21)1(22)6(23)0(24).(25)7(26)9(27)。(28)D(29)X(30)Y(31)+(32)0(33).(34)3(35)%(36)、(37)米(38)1(39)0(40)年(41)債(42)利(43)回(44)り(45)+(46)1(47)0(48)b(49)p(50)。(51)
+That's 51 chars - too long.
+
+Let me shorten: "USD/JPY 160.79、円0.7%安。DXY+0.3%、米10年債+10bp。"
+U(1)S(2)D(3)/(4)J(5)P(6)Y(7) (8)1(9)6(10)0(11).(12)7(13)9(14)、(15)円(16)0(17).(18)7(19)%(20)安(21)。(22)D(23)X(24)Y(25)+(26)0(27).(28)3(29)%(30)、(31)米(32)1(33)0(34)年(35)債(36)+(37)1(38)0(39)b(40)p(41)。(42)
+= 42 chars ✓
+
+AUD/USD: "AUD/USD 0.6630、豪ドル+0.3%。DXY+0.3%、本日豪州GDP発表。"
+A(1)U(2)D(3)/(4)U(5)S(6)D(7) (8)0(9).(10)6(11)6(12)3(13)0(14)、(15)豪(16)ド(17)ル(18)+(19)0(20).(21)3(22)%(23)。(24)D(25)X(26)Y(27)+(28)0(29).(30)3(31)%(32)、(33)本(34)日(35)豪(36)州(37)G(38)D(39)P(40)発(41)表(42)。(43)
+= 43 chars - 1 over. Remove space after AUD/USD:
+"AUD/USD0.6630、豪ドル+0.3%。DXY+0.3%、本日豪州GDP発表。"
+A(1)U(2)D(3)/(4)U(5)S(6)D(7)0(8).(9)6(10)6(11)3(12)0(13)、(14)豪(15)ド(16)ル(17)+(18)0(19).(20)3(21)%(22)。(23)D(24)X(25)Y(26)+(27)0(28).(29)3(30)%(31)、(32)本(33)日(34)豪(35)州(36)G(37)D(38)P(39)発(40)表(41)。(42)
+= 42 chars ✓
+
+XAU/USD: "金3,615.24ドル、前日比0.3%安。実質金利上昇の中、リスク選好が高まる。"
+金(1)3(2),(3)6(4)1(5)5(6).(7)2(8)4(9)ド(10)ル(11)、(12)前(13)日(14)比(15)0(16).(17)3(18)%(19)安(20)。(21)実(22)質(23)金(24)利(25)上(26)昇(27)の(28)中(29)、(30)リ(31)ス(32)ク(33)選(34)好(35)が(36)高(37)ま(38)る(39)。(40)
+= 40 chars ✓
+
+Wait - "against the backdrop of higher real yields" is in the original for gold. So I can use this. But "リスク選好が高まる" - is this stated as a reason for gold's decline? The original says "Gold prices meanwhile edged slightly lower, down 0.3% to around US$3,615/oz against the backdrop of higher real yields." The "against the backdrop of higher real yields" is stated in the original as context for gold's decline. So I can use it.
+
+Let me revise: "金3,615.24ドル、前日比0.3%安。実質金利上昇の中での小幅下落。"
+金(1)3(2),(3)6(4)1(5)5(6).(7)2(8)4(9)ド(10)ル(11)、(12)前(13)日(14)比(15)0(16).(17)3(18)%(19)安(20)。(21)実(22)質(23)金(24)利(25)上(26)昇(27)の(28)中(29)で(30)の(31)小(32)幅(33)下(34)落(35)。(36)
+= 36 chars ✓
+
+**Step 24: badge check (16 chars max)**
+USD/JPY: "JPY 160 BREAK" = J(1)P(2)Y(3) (4)1(5)6(6)0(7) (8)B(9)R(10)E(11)A(12)K(13) = 13 chars ✓
+AUD/USD: "GDP WATCH" = 9 chars ✓
+XAU/USD: "REAL YIELD" = 10 chars ✓
+
+**Step 25: label 8 chars max**
+USD/JPY: "円安加速" = 4 chars ✓
+AUD/USD: "豪ドル上昇" = 6 chars ✓
+XAU/USD: "金小幅安" = 5 chars ✓
+
+**Step 26: themes**
+
+Theme 1 (market): 株式市場の広範な上昇
+- title: "AI株高・米金利急騰" (9文字) - too short? Min 12. Let me make it longer.
+- "AI株高と米金利急騰が同時進行" = 14文字 ✓
+- desc line1: "NASDAQ+1.3%、S&P500+0.9%上昇" = 
+  N(1)A(2)S(3)D(4)A(5)Q(6)+(7)1(8).(9)3(10)%(11)、(12)S(13)&(14)P(15)5(16)0(17)0(18)+(19)0(20).(21)9(22)%(23)上(24)昇(25) = 25 chars - slightly over 24. 
+  "NASDAQ+1.3%・S&P500+0.9%上昇" = N(1)A(2)S(3)D(4)A(5)Q(6)+(7)1(8).(9)3(10)%(11)・(12)S(13)&(14)P(15)5(16)0(17)0(18)+(19)0(20).(21)9(22)%(23)上(24)昇(25) = 25 - still 25. 
+  Let me try: "NASDAQ1.3%高、S&P500は0.9%高" = N(1)A(2)S(3)D(4)A(5)Q(6)1(7).(8)3(9)%(10)高(11)、(12)S(13)&(14)P(15)5(16)0(17)0(18)は(19)0(20).(21)9(22)%(23)高(24) = 24 chars ✓
+- desc line2: "欧州・アジアにも上昇が波及" = 欧(1)州(2)・(3)ア(4)ジ(5)ア(6)に(7)も(8)上(9)昇(10)が(11)波(12)及(13) = 13 chars - too short (min 18)
+  "欧州・アジア株も広く上昇、中国株は下落" = 欧(1)州(2)・(3)ア(4)ジ(5)ア(6)株(7)も(8)広(9)く(10)上(11)昇(12)、(13)中(14)国(15)株(16)は(17)下(18)落(19) = 19 chars ✓
+- impact: "株高・金利上昇" = 7文字 ✓
+- impact_dir: up
+
+Theme 2 (percent): 米経済指標
+- title: "米ISM製造業・JOLTS堅調" = 米(1)I(2)S(3)M(4)製(5)造(6)業(7)・(8)J(9)O(10)L(11)T(12)S(13)堅(14)調(15) = 15文字 ✓
+- desc line1: "ISM製造業指数は11月55.4で概ね横ばい" = I(1)S(2)M(3)製(4)造(5)業(6)指(7)数(8)は(9)1(10)1(11)月(12)5(13)5(14).(15)4(16)で(17)概(18)ね(19)横(20)ば(21)い(22) = 22 chars ✓
+- desc line2: "JOLTS求人750万→770万件に増加" = J(1)O(2)L(3)T(4)S(5)求(6)人(7)7(8)5(9)0(10)万(11)→(12)7(13)7(14)0(15)万(16)件(17)に(18)増(19)加(20) = 20 chars ✓
+- impact: "ドル高・金利上昇" = 8文字 ✓
+- impact_dir: up
+
+Theme 3 (bank): 豪州GDP・RBA
+- title: "豪Q3GDP予測上方修正とRBA" = 豪(1)Q(2)3(3)G(4)D(5)P(6)予(7)測(8)上(9)方(10)修(11)正(12)と(13)R(14)B(15)A(16) = 16文字 ✓
+- desc line1: "WestpacはQ3GDPを0.8%qtrに上方修正" = W(1)e(2)s(3)t(4)p(5)a(6)c(7)は(8)Q(9)3(10)G(11)D(12)P(13)を(14)0(15).(16)8(17)%(18)q(19)t(20)r(21)に(22)上(23)方(24)修(25)正(26) = 26 chars - over 24.
+  "WestpacのQ3GDP予測0.8%に上方修正" = W(1)e(2)s(3)t(4)p(5)a(6)c(7)の(8)Q(9)3(10)G(11)D(12)P(13)予(14)測(15)0(16).(17)8(18)%(19)に(20)上(21)方(22)修(23)正(24) = 24 chars ✓
+- desc line2: "RBAブロック総裁、インフレ対応に柔軟性強調" = R(1)B(2)A(3)ブ(4)ロ(5)ッ(6)ク(7)総(8)裁(9)、(10)イ(11)ン(12)フ(13)レ(14)対(15)応(16)に(17)柔(18)軟(19)性(20)強(21)調(22) = 22 chars ✓
+- impact: "豪ドル下支え" = 7文字 ✓
+- impact_dir: up
+
+Wait - "豪ドル下支え" as impact for RBA/GDP theme - is this stated in original? The original says "Today's Q3 GDP data for Australia will be a key piece of data to watch – an upside surprise to growth, especially if driven by momentum in the consumer, could spark a further rally." This is forward-looking. The impact should reflect what happened or what's expected. Let me reconsider.
+
+Actually the impact should be about the theme's market impact. The GDP revision is positive for AUD. But I need to be careful about causal language. Let me use "AUD注目材料" = 7文字 ✓
+
+Actually "豪ドル下支え" implies causation. Let me use "AUD注目材料" or "本日GDP発表" = 8文字 ✓
+
+**Step 27: Check post1 hashtags**
+Main topic: 米経済指標（ISM・JOLTS）or 株高
+Most important material tag: #米雇用 (JOLTS) or #米ISM
+Let me use #米ISM since ISM manufacturing is the first data mentioned.
+
+Actually the most prominent theme is the broad stock market rally. But for hashtag, I need the most important material. Given the events today include AU GDP, and the main overnight theme is stock rally + US data, I'll use #米雇用統計 - no, that's NFP. JOLTS is job openings. Let me use #米JOLTS or just #米雇用.
+
+Actually the most important material in the report seems to be the US data (ISM + JOLTS) and the stock market rally. I'll use #米ISM.
+
+**Step 28: Check all directions consistent**
+
+USD/JPY: UP ↑ - report_md ✓, pairs_image dir:up ✓, post2 ↑ ✓
+AUD/USD: UP ↑ - report_md ✓, pairs_image dir:up ✓, post2 ↑ ✓  
+XAU/USD: DOWN ↓ - report_md ✓, pairs_image dir:down ✓, post2 ↓ ✓
+EUR/USD: DOWN ↓ - report_md ✓, post2 ↓ ✓
+GBP/USD: DOWN ↓ - report_md ✓, post2 ↓ ✓
+
+**Step 29: Check ISM evaluation consistency**
+"essentially unchanged in November at 55.4" - I should describe this as "概ね横ばい" or "ほぼ変わらず" consistently. No "予想比" mentioned for ISM in original. For construction spending: "beat expectations" → 予想を上回る. For European core CPI: "better than expectations" → 予想を上回る改善（下振れ）.
+
+**Step 30: Dwelling prices**
+"dwelling prices fell 1.7% in November, marking the largest monthly decline in over 40 years" - this is in Domestic Data section, should be in ## 1.
+
+**Step 31: Dwelling approvals**
+"dwelling approvals, which fell 1.1% in October" - also in Domestic Data.
+
+Now let me compose the full JSON:
+
+**report_md ## 1:**
+
+Need to cover:
+- International Data: ISM (55.4), JOLTS (7.5mn→7.7mn, quit rate 2.1%, layoff 1.0%), Construction spending (+1.7%), European CPI (-0.6%, 4.0%→3.7%, core 2.6%→2.4%)
+- Domestic Data: Westpac Q3 GDP revision (0.8%qtr, 2.5%yr), dwelling prices (-1.7%), dwelling approvals (-1.1%), RBA Governor Bullock comments
+- Markets: stocks, bonds, FX, commodities
+
+Let me write the full report_md now.
+
+**Checking RBA Governor name**: "RBA Governor Bullock" - in Japanese, Michele Bullock is ミシェル・ブロック. The official Japanese name is ブロック総裁. I'm confident enough to use this.
+
+**Step 32: Check "billion" usage**
+JOLTS: "7.5mn to 7.7mn" - these are millions, not billions. 750万→770万 ✓
+
+**Step 33: Oil prices**
+Brent: closed ~96/bbl Monday, opened ~91/bbl Tuesday, now ~94.6/bbl
+WTI futures: 86.24, +4.7%
+
+In post1, I need to use ドル format: 94.6ドル, 86.24ドル etc.
+
+**Step 34: Copper and aluminium**
+"LME copper and aluminium lifting 1.4% and 1.5% respectively"
+Copper: 12265, +1.4% (from data table)
+
+**Step 35: VIX**
+VIX: 19.29, -12.2%
+
+**Step 36: ASX 200**
+8,998, +0.8%
+
+Now let me write the complete JSON. I'll be careful about character counts.
+
+**Final check on pairs_image reasons:**
+
+USD/JPY reason: "USD/JPY 160.79、円0.7%安。DXY+0.3%、米10年債+10bp。" = 42 chars ✓
+
+AUD/USD reason: "AUD/USD0.6630、豪ドル+0.3%。DXY+0.3%、本日豪州GDP発表。" = 42 chars ✓
+
+XAU/USD reason: "金3,615.24ドル、前日比0.3%安。実質金利上昇の中での小幅下落。" = 36 chars ✓
+
+**Check headline and alert:**
+headline: "AI株高・米金利急騰" = A(1)I(2)株(3)高(4)・(5)米(6)金(7)利(8)急(9)騰(10) = 10文字 ✓ (≤14)
+alert: "ドル円160円突破" = ド(1)ル(2)円(3)1(4)6(5)0(6)円(7)突(8)破(9) = 9文字 ✓ (≤12)
+
+Wait - is "急騰" appropriate? The original says "Bond yields moved higher across the globe" and "the 2Y and 10Y jumped 8bps and 10bps". "jumped" could justify "急騰". Let me keep it.
+
+Actually, let me reconsider. The original says "jumped 8bps and 10bps" - "jumped" is used. 10bps is a notable move. I'll keep "急騰" as the original uses "jumped" and "rose sharply" ("Global bond yields rose sharply").
+
+**Check themes icon uniqueness:**
+Theme 1: market
+Theme 2: percent  
+Theme 3: bank
+All different ✓
+
+**Check post1 → lines (1 fact each):**
+Need to ensure each → line has only 1 fact.
+
+**Check post2 format:**
+- 5 pairs in order: USDJPY, AUDUSD, XAUUSD, EURUSD, GBPUSD
+- Each has current value (except GBP if not in FX table)
+- GBP/USD: not in FX rate table directly, but original says "Sterling (–0.2%)" so direction is clear. But current value? The FX table doesn't show GBP/USD directly. So I should omit the current value for GBP/USD in post2.
+
+Wait, let me re-read the FX table. The table shows:
+- AUD/GBP: 0.5093
+- EUR/USD: 1.0865
+- USD/JPY: 160.79
+- AUD/USD: 0.6630
+
+GBP/USD is NOT in the FX table. So in post2, I write:
+"#GBPUSD ↓ ポンド下落"
+without a current value.
+
+**Check post2 根拠 for GBP/USD:**
+"ポンドは対ドルで0.2%下落。DXY+0.3%、米10年債利回り+10bp。"
+This is factual, no causal language. ✓
+
+**Check post2 根拠 for EUR/USD:**
+"ユーロは対ドルで0.2%下落。EUR/USD 1.0865。DXY+0.3%、米10年債+10bp。"
+
+**Check post2 根拠 for XAU/USD:**
+"金は前日比0.3%下落し3,615.24ドル。実質金利上昇の中での小幅下落。"
+The original says "against the backdrop of higher real yields" - this is stated as context. I can use it as "実質金利上昇の中" (事実の併記). ✓
+
+**Check post2 根拠 for AUD/USD:**
+"豪ドルは対ドルで0.3%上昇し0.6630。本日Q3GDP発表が注目材料。"
+
+**Check post2 根拠 for USD/JPY:**
+"円は対ドルで0.7%下落し160.79円。DXY+0.3%、米10年債利回り+10bp。"
+
+Now let me also verify the events table entries match original exactly:
+
+Original events:
+1. 8:45 NZ Building Permits Oct - -7.9%
+2. 8:45 NZ Terms Of Trade Q3 3.6% -9.0%
+3. 11:30 AU GDP Q3 0.5% 0.4%
+4. 11:30 AU GDP Q3 2.1% 2.1%
+5. 21:00 EZ Unemployment Rate Oct 6.5% 6.5%
+6. 0:15 US ADP Employment Change Nov 80k 86k
+
+Note: There are two AU GDP Q3 entries - one appears to be q/q (0.5% exp, 0.4% prev) and one y/y (2.1% exp, 2.1% prev). I'll include both as they appear.
+
+For event names, I need Japanese:
+1. NZ 建築許可件数 10月
+2. NZ 交易条件 Q3
+3. AU GDP Q3（前期比）
+4. AU GDP Q3（前年比）
+5. EZ 失業率 10月
+6. US ADP雇用者数変化 11月
+
+**Check src_time values:**
+8:45
