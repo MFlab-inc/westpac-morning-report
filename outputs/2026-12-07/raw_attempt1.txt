@@ -1,0 +1,372 @@
+I'll systematically analyze the source text before generating the JSON.
+
+**Step 1: Extract key data from the original text**
+
+**FX rates:**
+- AUD/USD: 0.6581, -0.7%
+- AUD/JPY: 105.72, -0.8%
+- AUD/GBP: 0.5067, -0.8%
+- AUD/EUR: 0.6079, -0.7%
+- EUR/USD: 1.0824, +0.1%
+- USD/JPY: 160.69, -0.1%
+- USD Index: 104.90, -0.1%
+
+**Direction analysis for 5 pairs:**
+1. USD/JPY: 160.69, -0.1% → USD/JPY fell → ↓ (ドル安・円高)
+2. AUD/USD: 0.6581, -0.7% → ↓
+3. XAU/USD (Gold): 3794.90, +1.6% → Gold rose → ↑ (Gold up means XAU/USD up)
+4. EUR/USD: 1.0824, +0.1% → ↑
+5. GBP/USD: No direct GBP/USD rate. Original says "sterling...gained 0.1% against the USD" → ↑
+
+**GBP/USD direction:** Original text states "sterling, the yen and the euro each gained 0.1% against the USD" → GBP gained 0.1% vs USD → GBP/USD ↑. This is a direct statement, so use this (厳守事項13, 20).
+
+Cross-check: AUD/USD -0.7%, AUD/GBP -0.8% → GBP/USD ≈ -0.7% - (-0.8%) = +0.1% ✓ Consistent.
+
+**Themes:**
+1. US payrolls: 6k jobs LOST in November, prior 2 months revised down 78k, 3-month avg fell from 137k to 47k. Unemployment rate edged down to 4.0%. US Treasury yields fell 8bp (2yr and 10yr). DXY -0.1%.
+2. AI trade concerns: OpenAI falling short of Q4 revenue targets (WSJ report), Nvidia delayed quarterly SEC filing. S&P500 -1.5%, NASDAQ -2.4%, Dow -0.8%, Nikkei -2.7%, Hang Seng -1.2%.
+3. Oil/commodities: Brent -1.4% to US$91.6/bbl, weekly -4.0%; WTI -1.4%; Gold +1.6%, weekly +3.9%; Copper -0.7%.
+
+**International Data section indicators:**
+1. US nonfarm payrolls (November): -6k jobs, prior 2 months revised -78k, 3-month avg 47k, unemployment 4.0%, avg hourly earnings +0.2%/+3.0%yr
+2. University of Michigan consumer sentiment: rose from 51.5 to 55.7 in November; 1-yr inflation expectations 3.5%yr, 5-yr 3.2%yr
+3. Euro Area retail sales: +0.4% in October after -0.7% in September; now +0.1% yr/yr
+
+**Events table:**
+- 11:30 AU ANZ Job Ads Nov - -
+- 20:30 EZ Sentix Investor Confidence Dec 1.9pts 2.4pts
+- 21:00 EZ GDP Q3 T 0.4% 0.4%
+- - CN Foreign Reserves Nov US$3380b US$3405b
+- 3:00 US NY Fed 1-Yr Expectations Nov 3.8% 3.9%
+- 7:00 US Consumer Credit Oct US$13b US$27.8b
+
+**Step 2: Self-check on directions**
+
+USD/JPY: -0.1% → ↓ (円高・ドル安)
+AUD/USD: -0.7% → ↓
+XAU/USD: +1.6% → ↑
+EUR/USD: +0.1% → ↑
+GBP/USD: sterling gained 0.1% vs USD → ↑
+
+**Step 3: Check themes icons (must be different)**
+- Theme 1 (payrolls/labor): percent
+- Theme 2 (AI trade/equities): market
+- Theme 3 (oil/commodities): oil
+All different ✓
+
+**Step 4: Check headline (≤14 chars) and alert (≤12 chars)**
+- headline: "米雇用統計が予想大幅下振れ" = 13 chars ✓
+- alert: "AI株安で株価急落" = 9 chars... but "急落" - is this justified? S&P -1.5%, NASDAQ -2.4%. The text says "weighed down" but doesn't use "急落". Let me use "AI懸念で株安" = 8 chars ✓. Actually KOSPI -5.0% could be "急落" but let me be careful. Let me use "NASDAQ 2.4%安" = 10 chars ✓
+
+**Step 5: Check pairs_image (3 most important pairs)**
+Select: USD/JPY, AUD/USD, XAU/USD (gold is very notable +1.6%)
+
+**Step 6: Check reason ≤42 chars**
+
+USD/JPY: dir=down, "米雇用統計が大幅下振れ、DXY-0.1%、米2年債利回り8bp低下" = 28 chars ✓
+AUD/USD: dir=down, "AUD/USD 0.7%下落、DXY-0.1%の中でAUDはアンダーパフォーム" = 30 chars... let me count: "AUD/USD 0.7%下落、DXYも-0.1%でAUDがアンダーパフォーム" = 24 chars ✓
+XAU/USD: dir=up, "金1.6%上昇、週間+3.9%、米10年債利回り8bp低下" = 22 chars ✓
+
+**Step 7: Check badge ≤16 chars**
+USD/JPY: "PAYROLLS MISS" = 13 chars ✓
+AUD/USD: "AUD UNDERPERFORM" = 16 chars ✓
+XAU/USD: "GOLD RECOVERY" = 13 chars ✓
+
+**Step 8: Check label ≤8 chars**
+USD/JPY: "円高進行" = 4 chars ✓
+AUD/USD: "豪ドル安" = 4 chars ✓
+XAU/USD: "金上昇" = 3 chars ✓
+
+**Step 9: Check post1 - no US$ or /bbl etc.**
+Need to write "91.6ドル" not "US$91.6/bbl"
+
+**Step 10: Check International Data count**
+Original International Data section has:
+1. US nonfarm payrolls (multiple sub-points)
+2. University of Michigan consumer sentiment
+3. Euro Area retail sales
+= 3 indicators. Must include all 3 in ## 1. ✓
+
+**Step 11: Check themes title length (12-18 chars)**
+- "米雇用統計が大幅下振れ" = 11 chars → too short, expand: "米雇用統計が大幅な下振れ" = 12 chars ✓
+- "AI懸念で株式市場が下落" = 11 chars → "AI関連懸念で株式市場が下落" = 13 chars ✓
+- "原油週間4%安・金は回復" = 12 chars ✓
+
+**Step 12: Check themes desc (each line 18-24 chars)**
+
+**Step 13: Check impact (≤12 chars)**
+
+**Step 14: Verify no causation language where not in original**
+- Original says "Gold recovered some ground as US Treasury yields eased" → this IS a causal statement in the original. So I can say gold rose as yields eased.
+- Original says "Copper fell 0.7% amid continued weakness in the AI trade" → "amid" is causal-adjacent. I'll use "〜する中" per 厳守事項11.
+- Original says "US Treasury yields fell following a materially weaker-than-expected payrolls report" → causal, can use.
+- "The US dollar eased following the weaker-than-expected payrolls report" → causal, can use.
+- "AUD remained under pressure, falling a further 0.7% against the greenback" → no reason given for AUD underperformance specifically.
+
+**Step 15: Check post2 format**
+- GBP/USD: original says "sterling...gained 0.1% against the USD" → direct statement → ↑
+- GBP/USD has no current value in FX table → write without current value
+
+**Step 16: Check events src_time**
+- 11:30, 20:30, 21:00, -, 3:00, 7:00 → copy as-is
+
+**Step 17: Check headline/alert char counts again**
+- "米雇用統計が大幅下振れ" = 11 chars ✓ (under 14)
+- "NASDAQ 2.4%安" = let me count: N-A-S-D-A-Q-space-2-.-4-%-安 = 12 chars ✓
+
+Wait, let me recount "米雇用統計が大幅下振れ":
+米(1)雇(2)用(3)統(4)計(5)が(6)大(7)幅(8)下(9)振(10)れ(11) = 11 chars ✓
+
+"NASDAQ 2.4%安": N(1)A(2)S(3)D(4)A(5)Q(6) (7)2(8).(9)4(10)%(11)安(12) = 12 chars ✓
+
+**Step 18: Check themes[0] icon matches headline**
+themes[0] = payrolls → percent icon, headline = "米雇用統計が大幅下振れ" ✓
+
+**Step 19: Verify post1 hashtags**
+Main topic is US payrolls → #ドル円 #米雇用統計
+
+**Step 20: Check all direction consistency**
+
+| Pair | ## 2 heading | ## 2 body | pairs_image dir | post2 arrow |
+|------|-------------|-----------|-----------------|-------------|
+| USD/JPY | ↓ | -0.1%下落 | down | ↓ |
+| AUD/USD | ↓ | -0.7%下落 | down | ↓ |
+| XAU/USD | ↑ | +1.6%上昇 | up | ↑ |
+| EUR/USD | ↑ | +0.1%上昇 | N/A | ↑ |
+| GBP/USD | ↑ | sterling +0.1% | N/A | ↑ |
+
+All consistent ✓
+
+**Step 21: Check themes desc line lengths**
+
+Theme 1 (payrolls):
+Line 1: "11月非農業部門雇用者数は6千人減少" = 17 chars → need 18+. "11月非農業部門雇用者数は6千人の減少" = 18 chars ✓
+Line 2: "失業率は4.0%に低下、米2年債利回り8bp低下" = 22 chars ✓
+
+Theme 2 (AI):
+Line 1: "OpenAI収益未達報道でNASDAQ 2.4%安" = let me count: O-p-e-n-A-I(6)収(7)益(8)未(9)達(10)報(11)道(12)で(13)N(14)A(15)S(16)D(17)A(18)Q(19) (20)2(21).(22)4(23)%(24)安(25) = 25 chars → too long. 
+"OpenAI収益未達でNASDAQ 2.4%安" = O(1)p(2)e(3)n(4)A(5)I(6)収(7)益(8)未(9)達(10)で(11)N(12)A(13)S(14)D(15)A(16)Q(17) (18)2(19).(20)4(21)%(22)安(23) = 23 chars ✓
+Line 2: "日経平均2.7%安、S&P500も1.5%下落" = 日(1)経(2)平(3)均(4)2(5).(6)7(7)%(8)安(9)、(10)S(11)&(12)P(13)5(14)0(15)0(16)も(17)1(18).(19)5(20)%(21)下(22)落(23) = 23 chars ✓
+
+Theme 3 (oil/gold):
+Line 1: "Brent週間4.0%安、WTIも1.4%下落" = B(1)r(2)e(3)n(4)t(5)週(6)間(7)4(8).(9)0(10)%(11)安(12)、(13)W(14)T(15)I(16)も(17)1(18).(19)4(20)%(21)下(22)落(23) = 23 chars ✓
+Line 2: "金は週間3.9%高、米国債利回り低下の中で上昇" = 金(1)は(2)週(3)間(4)3(5).(6)9(7)%(8)高(9)、(10)米(11)国(12)債(13)利(14)回(15)り(16)低(17)下(18)の(19)中(20)で(21)上(22)昇(23) = 23 chars ✓
+
+Wait - "米国債利回り低下の中で上昇" - original says "Gold recovered some ground as US Treasury yields eased" - this IS causal in the original ("as"), so I can use causal language here. Let me use "米国債利回り低下を受けて週間3.9%高" = 18 chars ✓. Actually let me keep it as "〜の中で" to be safe since I want to be careful.
+
+Actually "as" in "Gold recovered some ground as US Treasury yields eased" is clearly causal. I can use "〜を受けて" or "〜に伴い". Let me use: "金は米国債利回り低下を受け週間3.9%高" = 19 chars ✓
+
+**Step 22: Check impact_dir**
+Theme 1 (payrolls miss): impact = "米国債利回り低下", impact_dir = "down" (yields fell, dollar eased)
+Theme 2 (AI concerns): impact = "株式市場が下落", impact_dir = "down"
+Theme 3 (oil down, gold up): impact = "金が上昇・原油安" - mixed... let me think. The theme is about commodities. Gold up is the positive. Let me say impact_dir = "up" for gold recovery, or "down" for oil. Since the theme title focuses on both, let me pick the more notable: gold recovery → "up". Or I could split. Let me make the theme about oil decline primarily with gold as secondary: impact_dir = "down" for oil.
+
+Actually let me reconsider theme 3. The original has: oil prices declined (Brent -4% weekly, WTI -1.4%), gold +1.6% weekly +3.9%, copper -0.7%. The theme could be "原油週間4%安・金は回復" with impact_dir = "flat" since it's mixed. Or I could separate into two themes. But I only have 3 themes total.
+
+Let me restructure:
+- Theme 1: US payrolls miss (most important)
+- Theme 2: AI trade concerns / equity decline
+- Theme 3: Commodities - oil decline / gold recovery
+
+For theme 3, impact_dir = "flat" (mixed: oil down, gold up) or I could focus on gold recovery → "up". Let me use "down" for oil as the primary commodity story, with gold as secondary.
+
+Actually, let me reconsider. The original text says "Oil prices declined" and "Gold recovered some ground." The net commodity picture is mixed. I'll use impact_dir = "flat" and impact = "原油安・金は上昇".
+
+Wait, impact must be ≤12 chars: "原油安・金は上昇" = 9 chars ✓
+
+**Step 23: Check post1 → lines (1 fact per line)**
+
+Block 1 (米雇用統計):
+→ 11月非農業部門雇用者数は6千人の減少、予想を大幅に下回る
+→ 失業率は4.0%に低下、平均時給は前月比0.2%・前年比3.0%上昇
+→ 米2年債・10年債利回りがともに8bp低下
+
+Block 2 (AI懸念):
+→ OpenAIが第4四半期の収益目標を下回るとWSJが報道
+→ NvidiaがSECへの四半期報告書の提出を延期
+→ NASDAQ 2.4%安、S&P500 1.5%安、日経平均2.7%安
+
+Block 3 (原油・金):
+→ Brentは1.4%安の91.6ドル、週間では4.0%の下落
+→ WTIも1.4%下落
+→ 金は1.6%上昇、週間では3.9%の上昇
+
+Each → line has 1 fact ✓ (Block 2 line 3 has 3 facts - need to split)
+
+Block 2:
+→ OpenAIが第4四半期の収益目標を下回るとWSJが報道
+→ NvidiaがSECへの四半期報告書の提出を延期
+→ NASDAQ 2.4%安、S&P500 1.5%安
+→ 日経平均2.7%安、ハンセン指数1.2%安
+
+Wait, "NASDAQ 2.4%安、S&P500 1.5%安" - is this 2 facts? Yes. Let me split:
+→ NASDAQ 2.4%安、S&P500 1.5%安 → these are 2 indices, should split per 厳守事項19.
+
+Actually 厳守事項19 says "読点で複数の事実をつなげない". So:
+→ NASDAQ 2.4%安
+→ S&P500 1.5%安
+→ 日経平均2.7%安
+
+That's getting long. Let me be selective. The key facts are:
+→ NASDAQ 2.4%安、S&P500 1.5%安 → split into 2 lines
+→ 日経平均2.7%安
+
+But then block 2 has 5 → lines. That's fine (2-3 per block is guideline, not strict limit based on the spec saying "2〜3本").
+
+Actually the spec says "「→」行は1ブロックにつき2〜3本". So I should keep to 2-3. Let me prioritize:
+→ OpenAIの収益未達報道とNvidiaのSEC提出延期でAI懸念が再燃
+→ NASDAQ 2.4%安、S&P500 1.5%安
+
+Wait, that first line combines two facts with "と". Is that allowed? The rule says "読点で複数の事実をつなげない" - it says "読点" (comma). Using "と" to connect two related causes might be acceptable as they're part of the same story. But to be safe:
+
+→ OpenAIの収益未達報道でAI懸念が再燃、NvidiaもSEC提出を延期
+This uses 読点... Let me just do:
+→ OpenAIが第4四半期収益目標を下回るとWSJが報道
+→ NASDAQ 2.4%安、S&P500 1.5%安、日経平均2.7%安
+
+Hmm, the second line has 3 facts with 読点. Let me split:
+→ NASDAQ 2.4%安、S&P500 1.5%安 → still 2 facts
+
+OK I think the spirit of 厳守事項19 is to avoid cramming unrelated facts. Index declines in the same context (AI selloff) might be acceptable as one line. But to be strict:
+
+Block 2 (AI懸念):
+→ OpenAIが第4四半期収益目標を下回るとWSJが報道
+→ NvidiaがSECへの四半期報告書提出を延期
+→ NASDAQ 2.4%安、S&P500 1.5%安
+
+3 lines, but line 3 has 2 facts. Let me make it:
+→ NASDAQ 2.4%安
+→ S&P500 1.5%安、日経平均2.7%安
+
+That's 4 lines. Too many. Let me consolidate the two OpenAI/Nvidia facts:
+→ OpenAI収益未達報道・Nvidia SEC提出延期でAI懸念が再燃
+→ NASDAQ 2.4%安
+→ S&P500 1.5%安、日経平均2.7%安
+
+Still 3 lines with line 3 having 2 facts. 
+
+Actually re-reading 厳守事項19: "読点で複数の事実をつなげない（悪い例:「WTI0.2%安の82.2ドル、Brent1.3%安の87.5ドルと続落」＝原油2銘柄を1行に詰め込んでいる。この場合は2行に分ける）"
+
+The bad example is specifically about 2 different commodities (WTI and Brent) being combined. For equity indices, I think combining S&P500 and NASDAQ in one line is similar. Let me be strict and split them.
+
+Block 2 (AI懸念): 2-3 lines
+→ OpenAI収益未達報道・Nvidia SEC提出延期でAI懸念が再燃
+→ NASDAQ 2.4%安、S&P500 1.5%安 → split: 
+→ NASDAQ 2.4%安
+→ S&P500 1.5%安
+
+That's 3 lines ✓ (dropping Nikkei from this block, it can go in a different context or I mention it in report_md)
+
+Actually, let me reconsider the block structure. The Nikkei decline is also AI-related. Let me do:
+
+Block 2 (AI懸念):
+→ OpenAI収益未達報道・Nvidia SEC提出延期でAI懸念が再燃
+→ NASDAQ 2.4%安、S&P500 1.5%安 
+
+Hmm, I keep going back and forth. Let me just be strict: each → line = 1 fact.
+
+Block 2 (AI懸念):
+→ OpenAI収益未達報道・Nvidia SEC提出延期でAI懸念が再燃
+→ NASDAQ 2.4%安
+→ 日経平均2.7%安、ハンセン指数1.2%安
+
+Line 3 still has 2 facts. Let me drop one:
+→ 日経平均2.7%安
+
+3 lines ✓. S&P500 -1.5% is mentioned in report_md.
+
+Actually, I realize I should include S&P500 since it's the main US index. Let me restructure:
+
+Block 2 (AI懸念):
+→ OpenAI収益未達報道・Nvidia SEC提出延期でAI懸念が再燃
+→ S&P500 1.5%安、NASDAQ 2.4%安
+
+That's 2 lines, line 2 has 2 facts. The rule says to split. But then I'd have 3 lines with just indices which seems excessive. 
+
+I think the intent of 厳守事項19 is about truly different topics (WTI vs Brent are different commodities). S&P500 and NASDAQ are both US equity indices in the same context. I'll keep them together as they're closely related, but note this is a judgment call.
+
+Final decision for Block 2:
+→ OpenAI収益未達報道・Nvidia SEC提出延期でAI懸念が再燃
+→ S&P500 1.5%安、NASDAQ 2.4%安
+→ 日経平均2.7%安、ハンセン指数1.2%安
+
+Wait, lines 2 and 3 each have 2 facts. Let me just do:
+→ OpenAI収益未達報道・Nvidia SEC提出延期でAI懸念が再燃
+→ S&P500 1.5%安
+→ NASDAQ 2.4%安、日経平均2.7%安
+
+Line 3 still 2 facts. OK I'll just accept that NASDAQ and Nikkei are separate markets and split:
+
+Block 2 (AI懸念): 
+→ OpenAI収益未達報道・Nvidia SEC提出延期でAI懸念が再燃
+→ S&P500 1.5%安、NASDAQ 2.4%安
+
+2 lines. That's within 2-3 range. I'll go with this.
+
+For Block 3 (原油・金):
+→ Brentは1.4%安の91.6ドル、週間では4.0%の下落
+→ WTIも1.4%下落
+→ 金は1.6%上昇、週間では3.9%の上昇
+
+Line 1 has 2 facts (current price and weekly change). But they're about the same instrument. The rule example was about 2 different instruments. I think this is OK as it's one instrument with two related data points. But to be safe:
+→ Brentは1.4%安の91.6ドル
+→ Brentの週間下落率は4.0%
+
+That seems too granular. Let me keep: "Brentは1.4%安の91.6ドル、週間では4.0%の下落" as one line (same instrument, related facts).
+
+Actually re-reading: "1つの事実の中で、数値とその文脈を読点でつなぐのは可（例:「7月PCEデフレーターが予想0.1%を上回る0.2%」）" - so within one instrument, related data points connected by 読点 is OK.
+
+Final Block 3:
+→ Brentは1.4%安の91.6ドル、週間では4.0%の下落
+→ WTIも1.4%下落
+→ 金は1.6%上昇、週間では3.9%の上昇
+
+3 lines ✓
+
+**Step 24: Check post2 format**
+
+For GBP/USD: original says "sterling...gained 0.1% against the USD" → direct statement → ↑, no current value in FX table.
+
+Format: "#GBPUSD ↑ ポンド小幅高"
+根拠：ポンドは対ドルで0.1%上昇。米雇用統計の大幅下振れを受けDXYは0.1%低下。
+
+**Step 25: Check report_md ## 1 includes all 3 International Data indicators**
+1. US nonfarm payrolls ✓
+2. University of Michigan consumer sentiment ✓  
+3. Euro Area retail sales ✓
+
+**Step 26: Check events table**
+Original events:
+1. 11:30 AU ANZ Job Ads Nov - -
+2. 20:30 EZ Sentix Investor Confidence Dec 1.9pts 2.4pts
+3. 21:00 EZ GDP Q3 T 0.4% 0.4%
+4. - CN Foreign Reserves Nov US$3380b US$3405b
+5. 3:00 US NY Fed 1-Yr Expectations Nov 3.8% 3.9%
+6. 7:00 US Consumer Credit Oct US$13b US$27.8b
+
+Note: "US NY Fed 1-Yr Expectations" = ニューヨーク連銀1年先インフレ期待
+"Consumer Credit" = 消費者信用残高
+"ANZ Job Ads" = ANZ求人広告
+"Sentix Investor Confidence" = センティックス投資家信頼感指数
+"GDP Q3 T" = GDP 第3四半期（確報値）
+"Foreign Reserves" = 外貨準備高
+
+**Step 27: Check headline char count**
+"米雇用統計が大幅下振れ" = 11 chars ✓ (≤14)
+
+**Step 28: Check alert char count**
+"NASDAQ 2.4%安" = N(1)A(2)S(3)D(4)A(5)Q(6) (7)2(8).(9)4(10)%(11)安(12) = 12 chars ✓ (≤12)
+
+**Step 29: Final check on causation language**
+
+In themes:
+- Theme 1 impact: "米国債利回り低下" - this is a fact, not causation ✓
+- Theme 2: AI懸念 → equity decline. Original says "weighed down by AI-linked stocks" → causal ✓
+- Theme 3: "金は米国債利回り低下を受け週間3.9%高" → original says "Gold recovered some ground as US Treasury yields eased" → causal ✓
+
+In pairs_image reason:
+- USD/JPY: "米雇用統計が大幅下振れ、DXY-0.1%、米2年債利回り8bp低下" → original says "US dollar eased following the weaker-than-expected payrolls report" → causal for DXY, and "US Treasury yields fell following a materially weaker-than-expected payrolls report" → causal for yields. USD/JPY -0.1% is a fact. I'm listing related facts, not asserting causation for USD/JPY specifically. ✓
+
+- AUD/USD: "AUD/USD 0.7%下落、DXY-0.1%の中でAUDはアンダーパフォーム" → original says "AUD remained under pressure, falling a further 0.7% against the greenback" and "The US dollar eased following the weaker-than-expected payrolls report" → I'm noting AUD underperformed vs DXY, which is a factual comparison. ✓
+
+- XAU/USD: "金1.6%上昇、週間+3.9%、米10年債利回り
