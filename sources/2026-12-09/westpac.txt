@@ -1,127 +1,120 @@
-9 October 2026
+9 December 2026
 MORNING REPORT
 Today's economic developments and market movements.
 Key themes Data snapshot
-Risk sentiment softened FX Last 24 hrs Current Change AUS Interest Rate Swaps Last Change
-overnight as elevated oil TWI 64.7 -0.2% 30 day BBSY 4.61 -0.01
-prices and a renewed sell- AUD/USD 0.6962 0.0% 90 day BBSY 4.82 0.01
-off in global equity markets AUD/JPY 109.88 -0.2% 180 day BBSY 5.21 0.00
-reinforced an already cautious AUD/GBP 0.5261 -0.1% 1 year swap 4.90 0.00
-tone across financial markets. AUD/NZD 1.2423 -0.1% 2 year swap 4.91 -0.01
-AUD/EUR 0.6206 -0.2% 3 year swap 4.90 -0.02
-Oil prices extended their rally
-AUD/CNH 4.6666 0.0% 4 year swap 4.93 -0.03
-as markets remain sensitive
-AUD/SGD 0.8914 0.0% 5 year swap 4.98 -0.03
-to signs of re-escalation in
-AUD/HKD 5.4634 0.0% 6 year swap 5.03 -0.04
-the Middle East, despite
-AUD/CAD 0.9898 -0.3% 7 year swap 5.08 -0.05
-reports that negotiations are
-EUR/USD 1.1216 0.2% 8 year swap 5.14 -0.04
-ongoing and the US is not
-USD/JPY 157.84 -0.2% 9 year swap 5.20 -0.04
-preparing an attack before
-USD Index 102.10 -0.1% 10 year swap 5.24 -0.05
-the mid-term elections.
-Share markets remained Equities Close Change Government Bond Yields Close Change
-under pressure, with a sell- S&P/ASX 200 8,661 -0.8% Australia
-off in chipmakers taking hold S&P 500 7,765 -0.5% 3 year bond 4.90 -0.03
-after reports that OpenAI’s Japan Nikkei 69,042 -1.4% 10 year bond 5.39 -0.01
-annualised revenue figures Hang Seng 23,786 -1.4% United States
-are about $20bn less than Euro Stoxx 50 6,127 -0.9% 3-month T Bill 4.04 0.00
-initially signalled, extending UK FTSE100 10,442 -0.2% 2 year bond 4.75 -0.02
-an already cautious tone set VIX Index 15.47 2.6% 10 year bond 5.22 -0.06
-across Europe and Asia. Other (10 year yields)
-Commodities Current Change Germany 3.50 0.02
-Fed Governor Waller
-CRB Index 414.34 0.7% Japan 3.09 -0.01
-reinforced the view that
-Gold 4135.76 0.6% UK 5.48 0.04
-further policy tightening
-Copper 14309 -1.1%
-need not come at consecutive
-Oil (WTI futures) 90.82 2.9% Sydney Futures Exchange Current Change
-meetings, tempering
-Coal (coking) 267.00 0.4% 10 yr bond 5.36 -0.05
-expectations of a November
-Coal (thermal) 152.70 -0.2% 3 yr bond 4.90 -0.02
-rate hike. Strong demand at
-Iron Ore 91.00 -0.2% 3 mth bill rate 4.77 0.14
-the latest 30-year auction
-ACCU 36.13 -4.3% SPI 200 8,715 0.2%
-helped pull longer-dated
-Data as at 7:15am AEDT. Change is from the previous trading day (excluding the SFE, which is the change during the night
-yields away from recent highs. session). Source: Bloomberg.
+Global equities were mixed, FX Last 24 hrs Current Change AUS Interest Rate Swaps Last Change
+with US and Asian markets TWI 61.3 -0.3% 30 day BBSY 4.86 0.00
+supported by signs of AUD/USD 0.6579 -0.1% 90 day BBSY 4.99 0.00
+stabilisation in the AI trade, AUD/JPY 105.79 0.2% 180 day BBSY 5.31 0.02
+while European equities AUD/GBP 0.5057 -0.1% 1 year swap 4.75 -0.03
+struggled for traction. AUD/NZD 1.2159 -0.3% 2 year swap 4.52 -0.05
+AUD/EUR 0.6056 0.0% 3 year swap 4.42 -0.06
+US Treasury yields were
+AUD/CNH 4.3920 0.1% 4 year swap 4.41 -0.05
+little changed ahead of the
+AUD/SGD 0.8509 0.0% 5 year swap 4.44 -0.04
+upcoming FOMC decision and
+AUD/HKD 5.1526 -0.1% 6 year swap 4.49 -0.04
+CPI release, with markets
+AUD/CAD 0.9373 -0.1% 7 year swap 4.55 -0.04
+fully pricing a rate hike
+EUR/USD 1.0864 -0.1% 8 year swap 4.60 -0.04
+in December and further
+USD/JPY 160.79 0.3% 9 year swap 4.65 -0.04
+tightening in 2027.
+USD Index 104.73 0.1% 10 year swap 4.70 -0.03
+Australian government bond
+yields fell sharply following Equities Close Change Government Bond Yields Close Change
+the RBA’s widely expected S&P/ASX 200 9,136 -0.1% Australia
+decision to hold rates, S&P 500 7,251 0.4% 3 year bond 4.43 -0.09
+with Governor Bullock’s Japan Nikkei 60,012 0.7% 10 year bond 4.78 -0.08
+comments prompting swap Hang Seng 22,553 0.9% United States
+markets to bring forward rate Euro Stoxx 50 6,174 -0.2% 3-month T Bill 4.24 0.00
+cut expectations in 2027. UK FTSE100 10,952 -0.2% 2 year bond 4.82 0.03
+VIX Index 21.89 -5.9% 10 year bond 5.00 0.01
+The US dollar strengthened
+Other (10 year yields)
+modestly ahead of the FOMC
+Commodities Current Change Germany 3.18 -0.04
+decision.
+CRB Index 367.95 -1.2% Japan 2.70 -0.04
+Oil prices remained range- Gold 3762.64 -0.5% UK 5.13 -0.02
+bound as resilient Gulf Copper 12166 0.6%
+supply offset concerns Oil (WTI futures) 82.03 0.5% Sydney Futures Exchange Current Change
+around increased tanker Coal (coking) 255.00 0.4% 10 yr bond 4.79 -0.01
+attacks, while stabilising risk Coal (thermal) 152.85 1.1% 3 yr bond 4.43 -0.01
+sentiment supported gains in Iron Ore 89.15 -0.8% 3 mth bill rate 4.94 0.01
+copper and aluminium. ACCU 36.13 -4.3% SPI 200 9,146 -0.2%
+Data as at 7:00am AEST. Change is from the previous trading day (excluding the SFE, which is the change during the night
+session). Source: Bloomberg.
 Past performance is not a reliable indicator of future performance. The forecasts given above are predictive in character. Whilst every effort has been taken to ensure that the assumptions on which the forecasts are based are reasonable,
 the forecasts may be affected by incorrect assumptions or by known or unknown risks and uncertainties. The results ultimately achieved may differ substantially from these forecasts.
 1
 
 TODAY’S INSIGHTS
 Today’s key data and events
-Ryan Wells
+Luka Belobrajdic
 Economist, Westpac Group
 Time Event Exp Prev
-P: +61 401 423 628
-10:30 JP Household Spending Aug -3.6% -3.6%
-E: ryan.wells@westpac.com.au
-- CN M2 Money Supply Sep 7.4% 7.5%
-Financial Markets
-1:00 US Uni. Of Michigan Sentiment Oct Prel. 47.7pts 48.1pts
-• Share markets were once again weaker across the globe. The Times are AEDT. All data forecasts are m/m or q/q and seasonally adjusted unless otherwise
-specified. Forecasts for Australian data are our forecasts and for other countries they are
-pullback in risk sentiment was clearest during US trading, consensus forecasts.
-where a sell-off in chipmakers took hold following reports
-• Base metals felt the souring in risk sentiment overnight,
-that OpenAI’s annualised revenue figures are about $20bn
-with LME copper falling 1.1% to US$14,309/mt while LME
-less than initially signalled. The tech-heavy NASDAQ bore the
-aluminium dropped 2.1% to US$3,050/mt. Gold rose 0.6% to
-brunt of the decline (–1.3%), while the S&P 500 also moved
-around US$4,136/oz against the backdrop of lower real yields
-lower (–0.5%).
-and a slightly weaker USD.
-• That largely built on an already sour mood permeating
-through European and Asian markets against the backdrop of International Data
-elevated oil prices. The Euro Stoxx 50 (–0.9%) and FTSE 100
-(–0.2%) both dropped, but sharper falls were seen across In the US, initial jobless claims ticked slightly lower last week,
-Tokyo (–1.4%), Hong Kong (–1.4%), Shanghai (–1.1%) and to 197k from 199k (revised up from 197k). That was slightly
-Seoul (–2.6%). The ASX 200 also fell 0.8%. better than the markets expectations – the low and stable
-level of claims indicates the labour market is not in stress.
-• Treasuries effectively unwound yesterday’s steepening
-following a strong turn-out at the latest 30-year auction, The FOMC’s Waller spoke overnight, stating that further hikes
-which ended up pulling 10-year and 30-year yields down are necessary but they need not come consecutively: “If the
-6bps and 7bps to 5.22% and 5.60% respectively, a decent economic data continue to come in as expected, I anticipate
-margin under recent highs. Meanwhile, expectations for back- additional hikes to support a timelier return of inflation to
-to-back Fed rate hikes continued to ease following comments our 2% goal”; “But there is some flexibility about when those
-from the FOMC’s Waller overnight, supporting a smaller rally hikes will occur. The hikes do not need to come at consecutive
-at the short-end, with the 2-year down 2bps to 4.75%. meetings, but they should be in place in an acceptable period
-of time.”
-• Bonds were fairly mixed elsewhere, with 10-year Bunds up
-2bps, 10-year Gilts up 4bps while 10-year JGBs inched 1bp
-lower. ACGBs rallied during local trading, and that momentum
-looks to have persisted in futures trading overnight. Swaps
-markets have continued to pull-back on a follow-up RBA rate
-hike in November, with only 4bps priced in, while a December
-rate hike is still seen at roughly around 50/50 odds.
-• The USD was looking firmer during European trading before
-slipping after the NY open, the DXY finishing 0.1% lower
-on the day at around 102.1. The Euro finished 0.1% higher
-against the greenback following comments from the ECB
-President Lagarde stating that the ECB are “attentive to
-markets” and that the ECB “has tools to counter unwarranted
-markets”. The Yen and Sterling meanwhile rose 0.1% and
-0.2% against the USD respectively. The Aussie dollar bucked
-the wider trend, edging 0.1% lower.
-• Crude oil prices extended their rally overnight, with Brent
-jumping 3.3% to US$103.5/bbl as markets remain on edge
-following the recent re-escalation in the Middle East. Prices
-did come off an intraday peak of just under US$106/bbl,
-however, finding only some relief at the margin after Iran
-confirmed negotiations are “still ongoing”, while President
-Trump said the US is having “productive discussions” with
-Iran and “will not be attacking Iran at any time prior to the
-Midterm Elections”.
+P: +61 403 657 603
+E: luka.belobrajdic@westpac.com.au 12:00 NZ RBNZ Policy Decision 9/12/2026 3.0% 2.8%
+12:30 CN PPI Nov 5.2% 5.7%
+Financial Markets 12:30 CN CPI Nov 0.6% 0.7%
+- CN M2 Money Supply Nov 7.1% 7.1%
+• US equities recorded modest gains ahead of the upcoming
+1:45 CA BoC Policy Decision 9/12/2026 2.75% 2.50%
+FOMC decision. The S&P 500 rose 0.4%, while the NASDAQ
+gained 0.8% as Nvidia steadied and the Dow Jones advanced 2:00 US Existing Home Sales Nov -2.7% -5.5%
+0.6%. European equities struggled for traction, with the Euro 2:00 US Wholesale Inventories Oct Final 0.9% 0.9%
+Stoxx 50 declining for a third consecutive session, down
+6:00 US FOMC Policy Decision 9/12/2026 4.125% 3.875%
+0.2%, while the FTSE 100 also fell 0.2%.
+Times are AEST. All data forecasts are m/m or q/q and seasonally adjusted unless otherwise
+• Signs of stabilisation in the AI trade helped Asian equities specified. Forecasts for Australian data are our forecasts and for other countries they are
+consensus forecasts.
+pare earlier losses. The KOSPI rose 2.0%, while the Hang
+Seng gained 0.9% and the Nikkei 225 advanced 0.7%. International Data
+Locally, the ASX 200 saw a choppy session ahead of the RBA
+decision, ultimately ending 0.1% lower as markets assessed The US NFIB small business optimism survey fell from 97.8 to
+the outlook for monetary policy. 95.2, remaining a touch above the 5-year average.
+• US Treasury yields were little changed ahead of the FOMC The US trade deficit widened in October from USD104.5bn
+decision, due early Thursday morning Australian time, and to USD120.3bn as import growth outpaced export’s gain
+Friday’s CPI release. The 2-year yield rose 3bps, while the 10- (respectively 5.8% and 2.8%). Both the AI infrastructure
+year yield gained 1bp. Futures markets continue to fully price investment cycle and household demand are contributing
+a hike at the upcoming FOMC meeting, taking the implied significantly to import growth, and are expected to continue
+year-end fed funds rate to 4.15%. Additional hikes remain doing so over the coming year.
+priced for March and September 2027. Elsewhere, global
+German industrial production disappointed materially in
+bond yields eased, with 10-year JGB and Bund yields both
+October, declining 2.8% in the month to be 2.4% lower over the
+falling 4bps, while gilt yields declined 2bps.
+year. This is despite a upwardly revised 1.2% gain in September.
+• Australian government bond yields fell across the curve as
+Yesterday, China’s trade balance was reported to have widened
+the RBA held rates steady, as widely expected. The 3-year
+from USD105bn in October to USD117.5bn in November,
+yield declined 9bps, while the 10-year yield fell 8bps.
+largely as expected. This is despite annual import growth
+Governor Bullock confirmed that holding rates was the only
+outpacing export growth, respectively 42% and 30%.
+option considered, while noting uncertainty around the need
+for further tightening. Swap markets subsequently brought
+forward expectations for rate cuts, with a June 2027 move Local Data
+now close to fully priced, August fully priced and a further cut
+in November also approaching full pricing. As widely expected, the RBA voted unanimously to hold the
+• The US dollar strengthened ahead of the FOMC decision, with cash rate at 4.85% at its December meeting. The decision
+the DXY up 0.1%. The AUD was little changed against the reinforces Westpac Economics’ view that the RBA’s tightening
+greenback, slipping 0.1% to 0.6579. The euro also declined cycle is likely complete, with August 2027 remaining our base
+0.1%, while the yen fell a sharper 0.3%. Sterling bucked the case for the first rate cut (see here).
+broader trend, gaining 0.1% against the USD. Business conditions declined sharply in November, falling 9pts
+• Oil prices remained range-bound as resilient Gulf supply to -11, while business confidence dropped a further 4pts to -19,
+offset concerns around increased attacks on tankers. Brent underscoring firms’ pessimism around the prospects for a near-
+rose 0.7% to US$90.5/bbl, while WTI gained 0.5%, with term recovery in activity (see here).
+other energy commodities also moving higher. Gold traded
+in a narrow range ahead of the FOMC decision, ultimately
+falling 0.5%. Copper and aluminium rose 0.6% and 0.7%
+respectively as market sentiment stabilised, while iron ore
+declined 0.8%.
 Past performance is not a reliable indicator of future performance. The forecasts given above are predictive in character. Whilst every effort has been taken to ensure that the assumptions on which the forecasts are based are reasonable,
 the forecasts may be affected by incorrect assumptions or by known or unknown risks and uncertainties. The results ultimately achieved may differ substantially from these forecasts.
 WESTPAC ECONOMICS
