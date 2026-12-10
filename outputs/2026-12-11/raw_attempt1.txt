@@ -1,0 +1,291 @@
+I need to carefully analyze the source text and produce the JSON output. Let me work through this systematically.
+
+**Key data from the report:**
+
+**FX rates:**
+- AUD/USD: 0.6508, -1.4%
+- AUD/JPY: 105.20, -1.1%
+- AUD/GBP: 0.5039, -0.4%
+- EUR/USD: 1.0764, -1.2%
+- USD/JPY: 161.66, +0.4%
+- USD Index: 105.70, +1.0%
+
+**For GBP/USD:** No direct rate in the table. Using cross calculation:
+GBP/USD change ≈ AUD/USD change − AUD/GBP change = -1.4% − (-0.4%) = -1.0%
+But the text says "Sterling and the euro lost ground against the greenback, declining 1.1% and 1.2%." - Sterling declined 1.1% directly stated! So GBP/USD fell 1.1% → direction: down.
+
+**XAU/USD:** Gold: 3698.00, -3.5% (text says "Gold fell 3.2% as the latest US inflation data reinforced expectations that interest rates would remain higher for longer" - there's a discrepancy: table shows -3.5%, text says 3.2%. I'll use the table value 3698.00, -3.5% for current value, but note the text says 3.2%. I'll use the table data as primary.)
+
+**Equities:**
+- S&P 500: 7,074, -2.5%
+- Nikkei: 59,814, +0.8%
+- ASX 200: 9,097, +0.1%
+- Euro Stoxx 50: 6,121, -1.4%
+- FTSE 100: 10,877, -0.9%
+
+**Bonds:**
+- US 2yr: 4.77%, -2bp
+- US 10yr: 4.93%, -2bp
+- Germany 10yr: 3.14%, -3bp
+- UK 10yr: 5.10%, -1bp
+- Japan 10yr: 2.65%, -1bp
+- Australia 3yr: 4.42%, flat
+- Australia 10yr: 4.74%, -2bp
+
+**Commodities:**
+- Gold: 3698.00, -3.5%
+- Copper: 12116, -2.0%
+- WTI: 81.63, -0.5% (text says WTI slipped 0.3% to US$81.3/bbl - discrepancy with table -0.5%. Use table value)
+- Brent: text says rose 0.5% to US$90.0/bbl (not in table)
+- Iron ore: 88.40, -1.1%
+- Coal (coking): 254.25, -0.3%
+- Coal (thermal): 153.60, +0.4%
+
+**US CPI:** Fell 0.1% in November; energy -4.6%; food +0.5% (second consecutive); core +0.2% (in line with expectations); shelter +0.4%; transport services +0.3%; medical care services -0.1%; core goods -0.1%; headline YoY 3.7%; core YoY 2.9%; 6-month annualized core 2.8%; ex food/energy/shelter 6m annualized 2.3%.
+
+**US Initial jobless claims:** edged up to 193k last week.
+
+**International Data section:** US CPI (detailed) and US initial jobless claims. That's the International Data section content.
+
+**Events table:**
+- 8:30 NZ Manufacturing PMI Nov - 54.9pts
+- 18:00 GB Trade Balance Oct -£3465b -£5134b
+
+Wait, the GB Trade Balance shows "Exp: -£3465b" and "Prev: -£5134b". These look like they should be in millions (£m) not billions. But I must transcribe as-is from the original. Actually looking at the original: "-£3465b" and "-£5134b" - these appear to be the values as written. I'll transcribe them as written.
+
+**Themes:**
+1. 米CPI発表とFRB利上げ長期化観測 - US CPI fell 0.1%, core +0.2% in line, higher-for-longer rate expectations
+2. 米株続落とリスクオフ - S&P500 -2.5%, sticky inflation and AI financing concerns
+3. 金急落・コモディティ安 - Gold -3.5%, copper -2.0%, iron ore -1.1%
+
+**Direction checks:**
+- USD/JPY: +0.4% → up (ドル高・円安)
+- AUD/USD: -1.4% → down
+- XAU/USD: -3.5% → down
+- EUR/USD: -1.2% → down
+- GBP/USD: text says "Sterling...declining 1.1%" → down
+
+**pairs_image (3 most important):** USD/JPY, AUD/USD, XAU/USD
+
+**headline:** 14文字以内 - "米CPI発表で利上げ長期化観測" = 14文字 ✓
+**alert:** 12文字以内 - "金3.5%下落" = 7文字 ✓ or "S&P500 2.5%安" = 11文字 ✓
+
+Let me count headline: 米(1)C(2)P(3)I(4)発(5)表(6)で(7)利(8)上(9)げ(10)長(11)期(12)化(13)観(14)測(15) = 15文字. Too long.
+Try: "米CPI・利上げ長期化" = 米(1)C(2)P(3)I(4)・(5)利(6)上(7)げ(8)長(9)期(10)化(11) = 11文字 ✓
+Or: "米CPI発表・高金利長期化" = 米C P I発表・高金利長期化 = 12文字 ✓
+
+Let me count carefully: 米=1, C=2, P=3, I=4, 発=5, 表=6, ・=7, 高=8, 金=9, 利=10, 長=11, 期=12, 化=13 = 13文字 ✓
+
+alert: "金3.5%下落" = 金=1, 3=2, .=3, 5=4, %=5, 下=6, 落=7 = 7文字 ✓
+
+**Themes icons - must be different:**
+1. percent (CPI/inflation)
+2. market (equities sell-off)
+3. gold/oil → use "oil" for commodities? or "default"
+
+Let me use: percent, market, default (for gold/commodities)
+
+**themes[0]:** 米CPI・高金利長期化観測
+- title: 12-18文字: "米CPI・高金利長期化観測" = 12文字 ✓
+- desc: 2 lines, 18-24 chars each
+- impact: 12文字以内
+- impact_dir: flat (CPI in line, but risk-off → down for markets)
+
+Actually for themes[0] about CPI and rate expectations: impact_dir could be "down" (negative for risk assets) or "flat" (CPI as expected). The impact on markets was negative (risk-off). Let me think about what impact_dir represents - it's the impact direction. CPI reinforcing higher-for-longer → negative for risk assets → "down".
+
+**themes[1]:** 米株続落・リスクオフ
+- title: "米株続落・リスクオフ拡大" = 11文字... let me count: 米=1,株=2,続=3,落=4,・=5,リ=6,ス=7,ク=8,オ=9,フ=10,拡=11,大=12 = 12文字 ✓
+- impact_dir: down
+
+**themes[2]:** 金・産業金属が下落
+- title: "金・産業金属が下落" = 9文字... need 12-18. "金3.5%安・産業金属も下落" = 金=1,3=2,.=3,5=4,%=5,安=6,・=7,産=8,業=9,金=10,属=11,も=12,下=13,落=14 = 14文字 ✓
+- impact_dir: down
+
+**pairs_image:**
+1. USD/JPY: up, "ドル高・円安", reason within 42 chars
+2. AUD/USD: down, "豪ドル下落", reason within 42 chars  
+3. XAU/USD: down, "金急落", reason within 42 chars
+
+Let me check reason lengths:
+- USD/JPY: "DXY+1.0%、米株安でリスクオフ、円は対ドルで0.4%下落" = let me count... too long. 
+  "DXY+1.0%、USD/JPY+0.4%、米株S&P500 2.5%安" = D=1,X=2,Y=3,+=4,1=5,.=6,0=7,%=8,、=9,U=10,S=11,D=12,/=13,J=14,P=15,Y=16,+=17,0=18,.=19,4=20,%=21,、=22,米=23,株=24,S=25,&=26,P=27,5=28,0=29,0=30, =31,2=32,.=33,5=34,%=35,安=36 = 36文字 ✓
+
+Actually for reason, I should focus on the FX movement and key context:
+- USD/JPY: "DXY+1.0%の105.70、円は対ドルで0.4%下落" = 22文字 ✓ but need more context
+  "DXY+1.0%の105.70、米株S&P500 2.5%安" = D(1)X(2)Y(3)+(4)1(5).(6)0(7)%(8)の(9)1(10)0(11)5(12).(13)7(14)0(15)、(16)米(17)株(18)S(19)&(20)P(21)5(22)0(23)0(24) (25)2(26).(27)5(28)%(29)安(30) = 30文字 ✓
+
+- AUD/USD: "AUD/USD 1.4%安の0.6508、DXY+1.0%" = A(1)U(2)D(3)/(4)U(5)S(6)D(7) (8)1(9).(10)4(11)%(12)安(13)の(14)0(15).(16)6(17)5(18)0(19)8(20)、(21)D(22)X(23)Y(24)+(25)1(26).(27)0(28)%(29) = 29文字 ✓
+
+- XAU/USD: "金3698ドル、3.5%下落、高金利長期化観測の中" = 金(1)3(2)6(3)9(4)8(5)ド(6)ル(7)、(8)3(9).(10)5(11)%(12)下(13)落(14)、(15)高(16)金(17)利(18)長(19)期(20)化(21)観(22)測(23)の(24)中(25) = 25文字 ✓
+
+Wait - for XAU/USD reason, the text says "Gold fell 3.2% as the latest US inflation data reinforced expectations that interest rates would remain higher for longer." This IS a stated reason in the original text. So I can use causal language here.
+
+"金3698ドル、3.5%下落、高金利長期化観測が重なる" = 金(1)3(2)6(3)9(4)8(5)ド(6)ル(7)、(8)3(9).(10)5(11)%(12)下(13)落(14)、(15)高(16)金(17)利(18)長(19)期(20)化(21)観(22)測(23)が(24)重(25)な(26)る(27) = 27文字 ✓
+
+But wait - the table shows -3.5% but the text says "fell 3.2%". I should note this discrepancy. For the current value, I'll use the table (3698.00, -3.5%) as the data snapshot. For the reason, I can reference the text's stated reason.
+
+Actually, looking more carefully: the table shows Gold: 3698.00, -3.5%. The text says "Gold fell 3.2%". These are slightly different. I'll use the table value (3698.00) as the current price and -3.5% as the change per the data snapshot. The text's "3.2%" might refer to a slightly different time window. I'll use the table data as primary for numbers.
+
+**Events:**
+1. 8:30 NZ Manufacturing PMI Nov - 54.9pts
+2. 18:00 GB Trade Balance Oct -£3465b -£5134b
+
+Wait, looking at the GB Trade Balance: "Exp: -£3465b" and "Prev: -£5134b". These seem unusual (billions for trade balance). But I must transcribe as written. Actually, looking again at the original: "18:00 GB Trade Balance Oct -£3465b -£5134b" - the format seems to be "Event Exp Prev" where Exp=-£3465b and Prev=-£5134b. I'll transcribe as written.
+
+Hmm, but actually these could be in millions (£m) with "b" being a formatting artifact. But I must transcribe as-is per the rules.
+
+**International Data check (厳守事項23):**
+The International Data section contains:
+1. US CPI (detailed breakdown)
+2. US initial jobless claims (193k)
+
+Both must be in ## 1. ✓
+
+**Domestic Data:** "No major releases." - nothing to add.
+
+**MYEFO:** "The Government's 2026 Mid-Year Economic and Fiscal Outlook is due today and is expected to show an improvement in the 2027FY budget deficit." - This is domestic/Australian data context.
+
+Now let me draft the full JSON:
+
+**report_md draft:**
+
+```
+# 2026年12月11日（金） Westpac IQ Morning Report
+
+## 1. ファンダメンタルズ・マクロ経済分析
+
+11月の米消費者物価指数（CPI）は前月比0.1%低下した。エネルギー価格が4.6%下落し、食料品価格の2か月連続0.5%上昇を相殺した。コアCPIは予想どおり0.2%上昇。コア内訳では、住居費が0.4%上昇した一方、輸送サービスは0.3%、医療サービスは-0.1%に鈍化した。コア財は0.1%低下。前年比では総合が3.7%、コアが2.9%。6か月年率換算ではコアが2.8%、食料・エネルギー・住居費を除くコアは2.3%となっており、2025年12月以降この水準以下で推移している。米新規失業保険申請件数は先週19万3,000件に小幅増加し、過去最低水準近辺にとどまった。
+
+こうした状況の中、米株式市場は続落した。S&P500は2.5%下落、ダウ・ジョーンズとナスダックはそれぞれ2.8%下落した。欧州市場もFRBの決定を受けて下落し、ユーロ・ストックス50が1.4%安、FTSE100が0.9%安となった。一方、アジア株式市場は水曜日の売りから概ね回復し、半導体関連株が牽引した。日経225は0.8%上昇、コスピは1.7%上昇、CSI300は0.5%上昇した。ハンセン指数は0.1%下落し、ASX200は0.1%上昇して3営業日連続の下落に歯止めをかけた。ただし株価先物は本日の寄り付きで再び売り圧力が強まることを示唆している。
+
+米国債利回りはやや低下し、2年債・10年債ともに2bp低下してそれぞれ4.77%・4.93%となった。先物市場は3月までにFRBが追加利上げを1回、6月までに2回実施することを引き続き織り込んでいる。欧州債利回りも低下し、10年独国債は3bp低下の3.14%、10年英国債は1bp低下の5.10%となった。豪州国債利回りはほぼ横ばいで、3年債は4.42%で変わらず、10年債は2bp低下の4.74%となった。スワップ市場ではRBAの利下げ観測に大きな変化はなく、8月までに1回、11月までに2回の利下げが織り込まれている。なお、政府の2026年度中間経済財政見通し（MYEFO）が本日公表予定で、2027年度予算赤字の改善が見込まれている。
+
+コモディティ市場は概ね軟調だった。金は3.5%下落して3,698.00ドルとなった。銅は2.0%、鉄鉱石は1.1%それぞれ下落した。原料炭は0.3%下落の254.25ドル、一般炭は0.4%上昇の153.60ドルとなった。原油はペルシャ湾を通じた原油輸送が中東の緊張継続にもかかわらず続いている中、WTI先物は0.5%下落の81.63ドルとなった。
+
+## 2. テクニカル分析と本日の展望
+
+### USD/JPY ― 上昇（↑）
+現値161.66（前日比+0.4%）。DXYが1.0%上昇して105.70となる中、円は対ドルで0.4%下落した。米国株式市場の続落でリスクオフムードが広がり、米2年債・10年債利回りはともに2bp低下してそれぞれ4.77%・4.93%となった。先物市場はFRBの追加利上げを引き続き織り込んでいる。
+
+### AUD/USD ― 下落（↓）
+現値0.6508（前日比-1.4%）。豪ドルは対ドルで1.4%下落し、対円でも1.1%、対人民元でも1.3%それぞれ下落した。DXYが1.0%上昇する中、豪ドルは主要通貨の中でも下落幅が大きかった。ASX200は0.1%上昇したものの、株価先物は本日の寄り付きで再び売り圧力が強まることを示唆している。
+
+### XAU/USD ― 下落（↓）
+現値3,698.00ドル（前日比-3.5%）。原文では「金は3.2%下落した」とも記載されており、データスナップショットの-3.5%との間に若干の差異がある。金は大幅に下落した。原文は、最新の米インフレデータが金利の高止まり長期化観測を強化したことが金の下落と結びついていると明記している。
+
+### EUR/USD ― 下落（↓）
+現値1.0764（前日比-1.2%）。ユーロは対ドルで1.2%下落した。DXYが1.0%上昇する中、欧州株式市場も下落し、ユーロ・ストックス50は1.4%安となった。10年独国債利回りは3bp低下の3.14%となった。
+
+### GBP/USD ― 下落（↓）
+原文のFXレート表に現値の記載なし。原文本文に「スターリングとユーロは対ドルで下落し、それぞれ1.1%・1.2%下落した」と直接記載されているため、GBP/USDは1.1%下落と判断する。10年英国債利回りは1bp低下の5.10%となった。
+
+## 3. 本日の重要イベント
+
+{EVENT_TABLE}
+
+出典: Westpac IQ Morning Report 2026/12/11
+```
+
+Now let me check the International Data section (厳守事項23):
+- US CPI: ✓ covered in detail
+- US initial jobless claims: ✓ covered
+
+Both are in ## 1. ✓
+
+**Self-check on direction consistency:**
+- USD/JPY: +0.4% → up ↑ → pairs_image dir: up, post2: ↑ ✓
+- AUD/USD: -1.4% → down ↓ → pairs_image dir: down, post2: ↓ ✓
+- XAU/USD: -3.5% → down ↓ → pairs_image dir: down, post2: ↓ ✓
+- EUR/USD: -1.2% → down ↓ → post2: ↓ ✓
+- GBP/USD: -1.1% (direct statement) → down ↓ → post2: ↓ ✓
+
+**Check themes icons - all different:**
+- themes[0]: percent ✓
+- themes[1]: market ✓
+- themes[2]: default ✓ (or oil? No, it's about gold/metals. "default" works)
+
+Actually let me reconsider themes[2] icon. Options: oil | market | bank | globe | percent | default. For gold/commodities, "oil" could work as a commodity icon, or "default". I'll use "oil" for commodities theme since it's the closest to commodity markets.
+
+But wait - themes[1] is about equities (market), themes[0] is about CPI (percent), themes[2] about gold/metals. "oil" for gold/metals is a stretch but it's the closest available option. I'll use "default" for gold/metals.
+
+Actually, re-reading: icons available are oil | market | bank | globe | percent | default. For gold/commodities, I'll use "default" since there's no specific gold icon.
+
+**Check post1 hashtags:**
+Main topic is US CPI → #ドル円 #米CPI ✓
+
+**Check post2 format:**
+- All 5 pairs in order
+- GBP/USD: no current value in FX table → omit number, just show direction
+- End with 出典 and #ドル円 #為替
+
+**Check 厳守事項21 (no US$ or /bbl etc in post1/post2):**
+Need to write prices as "81.63ドル" not "US$81.63/bbl"
+
+**Check 厳守事項11 (no unwarranted causation):**
+- For XAU/USD: "Gold fell 3.2% as the latest US inflation data reinforced expectations that interest rates would remain higher for longer" - this IS a stated reason in the original. So I can use causal language for gold.
+- For USD/JPY: "The US dollar surged amid a broader risk-off mood" - this is stated. So "リスクオフムードの中" is appropriate.
+- For AUD/USD: "The AUD was among the weaker performers, sliding 1.4% against the USD" - no specific reason stated for AUD beyond the general risk-off/DXY rise.
+
+**Check 厳守事項24 (billion):**
+GB Trade Balance: -£3465b and -£5134b - these appear to be in the original as written. I'll transcribe as-is in events.
+
+**Check 厳守事項26 (bp not bps):**
+"2bps" → "2bp" ✓
+
+**Check 厳守事項30 (FRB official titles):**
+No specific FRB officials mentioned in this report.
+
+**Check 厳守事項8 (names):**
+No Japanese public figures mentioned by name in this report.
+
+**Check headline/alert character counts:**
+- headline: "米CPI・高金利長期化観測" = 米(1)C(2)P(3)I(4)・(5)高(6)金(7)利(8)長(9)期(10)化(11)観(12)測(13) = 13文字 ✓
+- alert: "金3.5%下落" = 金(1)3(2).(3)5(4)%(5)下(6)落(7) = 7文字 ✓
+
+Actually, let me reconsider the alert. The most eye-catching event might be the S&P500 -2.5% or gold -3.5%. Gold -3.5% is quite dramatic. "金3.5%下落" is good.
+
+Or "S&P500 2.5%安" = S(1)&(2)P(3)5(4)0(5)0(6) (7)2(8).(9)5(10)%(11)安(12) = 12文字 ✓ - this is also eye-catching.
+
+I'll go with "金3.5%下落" as it's the most dramatic single-asset move.
+
+**themes title character counts:**
+- themes[0]: "米CPI・高金利長期化観測" = 13文字 ✓ (12-18)
+- themes[1]: "米株続落・リスクオフ拡大" = 米(1)株(2)続(3)落(4)・(5)リ(6)ス(7)ク(8)オ(9)フ(10)拡(11)大(12) = 12文字 ✓
+- themes[2]: "金3.5%安・産業金属も下落" = 金(1)3(2).(3)5(4)%(5)安(6)・(7)産(8)業(9)金(10)属(11)も(12)下(13)落(14) = 14文字 ✓
+
+**themes desc (18-24 chars per line):**
+
+themes[0]:
+Line 1: "コアCPIは予想どおり0.2%上昇" = コ(1)ア(2)C(3)P(4)I(5)は(6)予(7)想(8)ど(9)お(10)り(11)0(12).(13)2(14)%(15)上(16)昇(17) = 17文字... need 18-24.
+"コアCPIは予想どおり0.2%上昇した" = 18文字 ✓
+Line 2: "高金利長期化観測が市場を圧迫する中" = 高(1)金(2)利(3)長(4)期(5)化(6)観(7)測(8)が(9)市(10)場(11)を(12)圧(13)迫(14)す(15)る(16)中(17) = 17文字... 
+"高金利長期化観測が市場を圧迫する中で" = 18文字 ✓
+
+themes[1]:
+Line 1: "S&P500は2.5%下落し続落が続く" = S(1)&(2)P(3)5(4)0(5)0(6)は(7)2(8).(9)5(10)%(11)下(12)落(13)し(14)続(15)落(16)が(17)続(18)く(19) = 19文字 ✓
+Line 2: "欧州株も下落、アジア株は概ね回復" = 欧(1)州(2)株(3)も(4)下(5)落(6)、(7)ア(8)ジ(9)ア(10)株(11)は(12)概(13)ね(14)回(15)復(16) = 16文字... 
+"欧州株も下落、アジア株は概ね回復した" = 18文字 ✓
+
+themes[2]:
+Line 1: "金は3.5%下落し3,698ドルとなった" = 金(1)は(2)3(3).(4)5(5)%(6)下(7)落(8)し(9)3(10),(11)6(12)9(13)8(14)ド(15)ル(16)と(17)な(18)っ(19)た(20) = 20文字 ✓
+Line 2: "銅2.0%安、鉄鉱石1.1%安と軟調" = 銅(1)2(2).(3)0(4)%(5)安(6)、(7)鉄(8)鉱(9)石(10)1(11).(12)1(13)%(14)安(15)と(16)軟(17)調(18) = 18文字 ✓
+
+**themes impact (12文字以内):**
+- themes[0]: "ドル高・株安" = 7文字 ✓
+- themes[1]: "リスクオフ継続" = 8文字 ✓
+- themes[2]: "コモディティ安" = 8文字 ✓
+
+**themes impact_dir:**
+- themes[0]: down (negative for risk assets)
+- themes[1]: down
+- themes[2]: down
+
+**pairs_image badge (16文字以内, 2語まで):**
+- USD/JPY: "RISK OFF" = 8文字 ✓
+- AUD/USD: "AUD WEAK" = 8文字 ✓
+- XAU/USD: "GOLD FALLS" = 10文字 ✓
+
+**pairs_image reason (42文字以内):**
+Let me recount carefully:
+
+USD/JPY: "DXY+1.0%
