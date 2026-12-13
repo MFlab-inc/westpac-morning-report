@@ -1,0 +1,381 @@
+I'll carefully analyze the source text and construct the JSON output following all mandatory rules.
+
+**Pre-output self-checks:**
+
+**G1: Direction consistency check for 5 pairs:**
+- USD/JPY: 161.36, change -0.2% → yen strengthened 0.2% against USD → USD/JPY fell → ↓ (dollar down, yen up)
+- AUD/USD: 0.6527, +0.3% → ↑
+- XAU/USD: 3730.92, +1.3% → ↑
+- EUR/USD: 1.0788, +0.2% → ↑
+- GBP/USD: No direct GBP/USD rate given. AUD/GBP: +0.2%, AUD/USD: +0.3% → GBP/USD ≈ +0.3% - (+0.2%) = +0.1% → ↑ (slight rise)
+
+**G2: International Data check:**
+Only one section: "UK monthly GDP was flat in October, a touch below expectations. The three-month pace remained robust at 0.6%. UK industrial production rose 0.3% in October despite a 0.4% decline in manufacturing production. Over the year, industrial production is up 1.8%yr, and manufacturing production 3.6%yr."
+→ All UK data items: UK月次GDP(10月)、UK鉱工業生産(10月)、UK製造業生産(10月)、年間鉱工業生産、年間製造業生産 — these are all from one paragraph, essentially one release. I'll cover all.
+
+**G3: Causation check:**
+- Oil plunged: "amid reports of rising Middle Eastern exports and a change in Israel's government" — explicitly stated reason ✓
+- Gold rebounded: "rebounded from its steepest one-day decline since September" — no explicit reason for rebound given, just context of prior decline
+- USD eased: stated as fact, DXY -0.2%
+- AUD gained: stated as fact +0.3%
+- Euro rose: stated as fact +0.2%
+- Sterling "little changed" — no percentage given directly
+- Yen strengthened 0.2% — stated
+
+**G4: GBP/USD direction:**
+AUD/GBP +0.2%, AUD/USD +0.3% → GBP/USD ≈ 0.3% - 0.2% = +0.1% → ↑ (slight rise/横ばい寄り上昇)
+Sterling described as "little changed" in text — this supports near-flat but slightly up.
+
+**G5: Events table check:**
+- 8:30 NZ BusinessNZ PSI Nov - 51.7pts
+- 8:45 NZ Card Spending Nov - -1.2%
+- 10:50 JP Tankan Large Manufacturers Q4 26pts 24pts
+- 11:01 GB Rightmove House Prices Dec - -1.8%
+- 15:30 JP Industrial Production Oct Final - -1.6%
+- 0:30 CA CPI Nov -0.4% 0.2%
+- 0:30 CA CPI Nov y/y 2.6% 3.1%
+
+**G6: Headline/Alert character count:**
+- headline: "原油急落と中央銀行週" = 10文字 ✓ (under 14)
+- alert: "Brent 6%安" = 9文字 ✓ (under 12)
+
+Wait, let me reconsider. "急落" — is this appropriate? The text says "plunged" and "tumbled" for oil, -5.8% WTI, -6.0% Brent. This is a significant move. The original uses "plunged" and "tumbled" — these are strong terms. I'll use "急落" for oil as the original explicitly describes it as a dramatic move.
+
+**G7: themes icons — all different:**
+- theme1: oil (oil prices)
+- theme2: bank (central banks)
+- theme3: market (equities/ASX)
+
+**G8: pairs_image reason ≤42 chars:**
+Need to check each.
+
+**G9: post1/post2 no US$/bbl/oz/mt:**
+Must use ドル notation.
+
+**G10: billion conversion:**
+No billion figures in this report.
+
+**G11: Domestic Data:**
+MYEFO released — underlying cash balance improves by $6.5bn to $25bn deficit in FY2027, deteriorates by ~$13bn across forward estimates. Fiscal impulse revised 0.3ppts of GDP higher in FY2027.
+
+**G12: headline ≤14 chars, alert ≤12 chars:**
+- "原油急落と中銀週" = 9文字 ✓
+- "Brent 6%安" = 9文字 ✓ (B-r-e-n-t space 6 % 安 = 9)
+
+Actually let me recount: B(1)r(2)e(3)n(4)t(5) (6)6(7)%(8)安(9) = 9文字 ✓
+
+**G13: Direction consistency across all outputs:**
+- USD/JPY: ↓ (dir: down) — "円高・ドル安" 
+- AUD/USD: ↑ (dir: up)
+- XAU/USD: ↑ (dir: up)
+- EUR/USD: ↑ (dir: up)
+- GBP/USD: ↑ (dir: up, slight)
+
+pairs_image: select 3 most important → USD/JPY, XAU/USD, AUD/USD (oil is big story but no oil pair in the 5; EUR/USD also moved)
+
+Let me select: USD/JPY (yen move notable), XAU/USD (gold rebound notable), AUD/USD (AUD recovery)
+
+Actually given the big themes are oil, central banks, equities — USD/JPY (yen/central bank), XAU/USD (gold rebound), EUR/USD (ECB meeting upcoming) might be better. Let me go with USD/JPY, XAU/USD, EUR/USD.
+
+**Checking post2 根拠 for each pair:**
+
+USD/JPY ↓: USD/JPY -0.2% (yen strengthened). DXY -0.2% to 105.51. BoJ expected to hike 25bp Friday.
+AUD/USD ↑: +0.3% to 0.6527. DXY -0.2%.
+XAU/USD ↑: +1.3% to 3,730.92ドル/oz. Rebounded from steepest one-day decline since September.
+EUR/USD ↑: +0.2% to 1.0788. ECB expected to hike 25bp this week.
+GBP/USD ↑ (slight, ~+0.1%): "sterling was little changed." AUD/GBP +0.2%, AUD/USD +0.3% → ~+0.1%.
+
+**pairs_image reason check (≤42 chars):**
+
+USD/JPY down: "DXY0.2%安の105.51、円は対ドルで0.2%上昇" = 22文字 ✓
+XAU/USD up: "金は前日の急落後に1.3%反発、3,731ドル" = 20文字 ✓  
+Wait: 金(1)は(2)前(3)日(4)の(5)急(6)落(7)後(8)に(9)1(10).(11)3(12)%(13)反(14)発(15)、(16)3(17),(18)7(19)3(20)1(21)ド(22)ル(23) = 23文字 ✓
+
+EUR/USD up: "ユーロは対ドルで0.2%上昇、ECB今週利上げ予定" = 24文字 ✓
+
+**Self-check on "急" usage:**
+- Gold: "rebounded from its steepest one-day decline since September" — the prior decline was steep, but the rebound itself (+1.3%) — I should not call the rebound "急反発." I'll say "反発"
+- Oil: "plunged" / "tumbled" — these are strong terms, -5.8% and -6.0%. I can use "急落" for oil as the original uses "plunged/tumbled"
+
+**Re-checking GBP/USD direction for report_md ## 2:**
+Original says "sterling was little changed." AUD/GBP +0.2%, AUD/USD +0.3% → GBP/USD ≈ +0.1%. This is consistent with "little changed" — essentially flat to very slightly up. I'll say ↑ with "小幅上昇" but note it's essentially flat. Actually given "little changed" I could go → (flat). But the calculation gives +0.1% which is technically up. The original text says "little changed" which suggests near-flat. I'll go with → (flat) since "little changed" is the direct description and +0.1% is within noise. 
+
+Wait — rule 13 says: "GBP自身の直接記載がある場合はそれを最優先する." "sterling was little changed" — this IS a direct description of sterling's movement. "Little changed" = essentially flat → direction: flat → →
+
+So GBP/USD: → (flat), label: "小幅横ばい"
+
+Let me recalculate: The rule says if GBP's own change is directly stated, use that. "Little changed" = flat. So dir: flat, → arrow.
+
+**Re-checking all direction consistency:**
+- USD/JPY: ↓ down
+- AUD/USD: ↑ up  
+- XAU/USD: ↑ up
+- EUR/USD: ↑ up
+- GBP/USD: → flat ("little changed")
+
+**pairs_image selection (3 from 5):**
+Most important today: USD/JPY (yen move, BoJ), XAU/USD (gold rebound from big drop), AUD/USD (AUD recovery) — or EUR/USD (ECB). 
+
+I'll go: USD/JPY, XAU/USD, AUD/USD as the three most market-relevant given the report's emphasis.
+
+**themes:**
+1. Oil plunge (most dramatic move) — icon: oil
+2. Central banks (BoJ/ECB/BoE all hiking this week) — icon: bank
+3. Equities (ASX worst day since March, Asian selloff) — icon: market
+
+**Domestic Data for ## 1:**
+MYEFO: underlying cash balance improves $6.5bn to $25bn deficit in FY2027, deteriorates ~$13bn across forward estimates. Fiscal impulse +0.3ppts GDP in FY2027.
+
+**International Data for ## 1:**
+UK GDP flat in October (slightly below expectations), 3-month pace +0.6%. UK industrial production +0.3% in October, manufacturing production -0.4%. Year-on-year: industrial production +1.8%, manufacturing +3.6%.
+
+**Checking events src_time (original times, not JST):**
+- "8:30" NZ BusinessNZ PSI
+- "8:45" NZ Card Spending
+- "10:50" JP Tankan
+- "11:01" GB Rightmove
+- "15:30" JP Industrial Production
+- "0:30" CA CPI (m/m)
+- "0:30" CA CPI (y/y)
+
+**post1 hashtags:**
+Main topic: oil plunge + central banks. Most important material tag: #原油 (oil is the biggest single move). So: #ドル円 #原油
+
+**Checking character counts for themes:**
+title must be 12-18 chars:
+- "原油急落と中東輸出増加" = 11文字 → too short, need 12+. "原油が8月来安値に急落" = 11文字. "原油急落、8月来の安値水準へ" = 13文字 ✓
+- "中銀3行が今週利上げ予定" = 12文字 ✓
+- "アジア株急落、ASX最大下落" = 13文字 ✓
+
+Wait, let me recount:
+"原油急落、8月来の安値水準へ" = 原(1)油(2)急(3)落(4)、(5)8(6)月(7)来(8)の(9)安(10)値(11)水(12)準(13)へ(14) = 14文字 ✓
+
+"中銀3行が今週利上げ予定" = 中(1)銀(2)3(3)行(4)が(5)今(6)週(7)利(8)上(9)げ(10)予(11)定(12) = 12文字 ✓
+
+"アジア株急落、ASX最大下落" = ア(1)ジ(2)ア(3)株(4)急(5)落(6)、(7)A(8)S(9)X(10)最(11)大(12)下(13)落(14) = 14文字 ✓
+
+**desc lines (18-24 chars each):**
+
+Theme 1 (oil):
+Line1: "Brent6%安の84.80ドル、WTI5.8%安" = B(1)r(2)e(3)n(4)t(5)6(6)%(7)安(8)の(9)8(10)4(11).(12)8(13)0(14)ド(15)ル(16)、(17)W(18)T(19)I(20)5(21).(22)8(23)%(24)安(25) = 25文字 → too long
+"Brent6%安、WTI5.8%安に急落" = B(1)r(2)e(3)n(4)t(5)6(6)%(7)安(8)、(9)W(10)T(11)I(12)5(13).(14)8(15)%(16)安(17)に(18)急(19)落(20) = 20文字 ✓
+Line2: "中東輸出増とイスラエル政変が背景" = 中(1)東(2)輸(3)出(4)増(5)と(6)イ(7)ス(8)ラ(9)エ(10)ル(11)政(12)変(13)が(14)背(15)景(16) = 16文字 → too short (need 18+)
+
+Hmm, but the rule says "原文が値動きの理由を明示していない場合、因果関係を断定して書かない" — but oil's reason IS explicitly stated: "amid reports of rising Middle Eastern exports and a change in Israel's government." So I can use this.
+
+"中東輸出増とイスラエル政権交代が背景" = 中(1)東(2)輸(3)出(4)増(5)と(6)イ(7)ス(8)ラ(9)エ(10)ル(11)政(12)権(13)交(14)代(15)が(16)背(17)景(18) = 18文字 ✓
+
+Theme 2 (central banks):
+Line1: "BoJ・ECB・BoEが今週利上げへ" = B(1)o(2)J(3)・(4)E(5)C(6)B(7)・(8)B(9)o(10)E(11)が(12)今(13)週(14)利(15)上(16)げ(17)へ(18) = 18文字 ✓
+Line2: "各25bp利上げが広く予想される" = 各(1)2(2)5(3)b(4)p(5)利(6)上(7)げ(8)が(9)広(10)く(11)予(12)想(13)さ(14)れ(15)る(16) = 16文字 → too short
+
+"BoEとECBは各25bp利上げ予想" = B(1)o(2)E(3)と(4)E(5)C(6)B(7)は(8)各(9)2(10)5(11)b(12)p(13)利(14)上(15)げ(16)予(17)想(18) = 18文字 ✓
+
+Theme 3 (equities):
+Line1: "ASXは3月初旬来最大の2.4%下落" = A(1)S(2)X(3)は(4)3(5)月(6)初(7)旬(8)来(9)最(10)大(11)の(12)2(13).(14)4(15)%(16)下(17)落(18) = 18文字 ✓
+Line2: "日経3.8%安、コスピ5.4%急落" = 日(1)経(2)3(3).(4)8(5)%(6)安(7)、(8)コ(9)ス(10)ピ(11)5(12).(13)4(14)%(15)急(16)落(17) = 17文字 → slightly short
+
+"日経3.8%安、コスピは5.4%急落" = 日(1)経(2)3(3).(4)8(5)%(6)安(7)、(8)コ(9)ス(10)ピ(11)は(12)5(13).(14)4(15)%(16)急(17)落(18) = 18文字 ✓
+
+**impact (≤12 chars):**
+Theme 1: "原油安・リスクオフ" = 9文字 ✓
+Theme 2: "利上げ観測継続" = 7文字 ✓  
+Theme 3: "株安・債券高" = 6文字 ✓
+
+**impact_dir:**
+Theme 1 (oil plunge): down
+Theme 2 (central banks hiking): up (rates going up) — but impact_dir should reflect market impact. Hiking = tightening = generally negative for risk. But bonds fell (yields up) in some markets... Actually for the market, rate hikes are generally negative. But the report says bond yields fell in most markets. I'll say "flat" or think about what the overall impact direction is. The theme is about upcoming hikes — the impact on markets is mixed. I'll say "down" for risk assets.
+
+Actually impact_dir should reflect the direction of the impact described. For central banks hiking: this is a tightening signal, generally negative for equities/risk. I'll use "down."
+
+Wait, but theme 2 is about upcoming hikes being "widely expected" — this is already priced in. The impact might be neutral/flat. Let me use "flat" since it's expected.
+
+Theme 3 (equities selloff): down
+
+So:
+- Theme 1 oil: impact_dir: down
+- Theme 2 central banks: impact_dir: flat (expected hikes, already priced)
+- Theme 3 equities: impact_dir: down
+
+**label for pairs_image (≤8 chars):**
+- USD/JPY down: "円高進行" = 4文字 ✓
+- XAU/USD up: "金反発" = 3文字 ✓
+- AUD/USD up: "豪ドル回復" = 5文字 ✓
+
+**badge (≤16 half-width chars, 2 words max):**
+- USD/JPY: "BOJ HIKE" = 8 chars ✓
+- XAU/USD: "GOLD REBOUND" = 12 chars ✓
+- AUD/USD: "DXY EASING" = 10 chars ✓
+
+**pairs_image reason (≤42 chars):**
+- USD/JPY: "円は対ドルで0.2%上昇、DXY0.2%安の105.51" 
+  = 円(1)は(2)対(3)ド(4)ル(5)で(6)0(7).(8)2(9)%(10)上(11)昇(12)、(13)D(14)X(15)Y(16)0(17).(18)2(19)%(20)安(21)の(22)1(23)0(24)5(25).(26)5(27)1(28) = 28文字 ✓
+
+- XAU/USD: "前日の大幅下落後に1.3%反発、3,731ドル"
+  = 前(1)日(2)の(3)大(4)幅(5)下(6)落(7)後(8)に(9)1(10).(11)3(12)%(13)反(14)発(15)、(16)3(17),(18)7(19)3(20)1(21)ド(22)ル(23) = 23文字 ✓
+
+- AUD/USD: "豪ドルは対ドルで0.3%上昇、DXY0.2%安"
+  = 豪(1)ド(2)ル(3)は(4)対(5)ド(6)ル(7)で(8)0(9).(10)3(11)%(12)上(13)昇(14)、(15)D(16)X(17)Y(18)0(19).(20)2(21)%(22)安(23) = 23文字 ✓
+
+**Checking "急" usage:**
+- Kospi 5.4% drop — I'll use "急落" as this is a large move and the original context implies significant concern
+- ASX 2.4% — the original says "worst session since early March" — significant but I'll say "大幅下落" not "急落"
+- Oil -5.8%/-6.0% — "急落" is appropriate as original uses "plunged/tumbled"
+- Gold +1.3% — NOT "急反発" — just "反発"
+
+**Checking post1 → lines (1 fact per line):**
+Need to ensure each → has only 1 fact.
+
+**Checking post2 根拠 lines:**
+Must include at least one additional fact beyond the rate change itself.
+
+**Final check on report_md ## 1 International Data coverage:**
+UK GDP flat Oct (below expectations) ✓
+UK 3-month pace +0.6% ✓
+UK industrial production +0.3% Oct ✓
+UK manufacturing production -0.4% Oct ✓
+UK industrial production +1.8%yr ✓
+UK manufacturing production +3.6%yr ✓
+All from one paragraph — I'll cover all these points.
+
+**Domestic Data:**
+MYEFO: cash balance improves $6.5bn to $25bn deficit FY2027, deteriorates ~$13bn forward estimates, fiscal impulse +0.3ppts GDP FY2027, financing task broadly unchanged ~2% GDP FY2027 and beyond.
+
+Now let me construct the full JSON:
+
+**report_md ## 1 (400-700 chars):**
+
+Need to cover:
+1. US equities stabilized (Nasdaq +1.1%, S&P +0.3%, Dow -0.3%)
+2. European equities fell (FTSE -0.8%, Euro Stoxx -0.7%)
+3. Asian equities hit hard (Nikkei -3.8%, Kospi -5.4%, Hang Seng -0.9%, CSI 300 -0.7%, ASX -2.4%)
+4. US Treasury yields mixed (2yr +1bp to 4.76%, 10yr -2bp to 4.89%)
+5. UK bonds outperformed (10yr -7bp) — lower oil prices and weaker-than-expected October growth data
+6. ACGBs rallied (3yr -3bp to 4.39%, 10yr -5bp to 4.69%)
+7. Japanese bonds rallied (10yr -10bp to 2.55%)
+8. BoJ expected to hike 25bp Friday, BoE and ECB expected to hike 25bp this week
+9. USD eased (DXY -0.2% to 105.51)
+10. AUD +0.3% to 0.6527
+11. EUR +0.2%
+12. Sterling little changed
+13. Yen +0.2%
+14. Oil plunged (Brent -6.0% to US$84.80/bbl, WTI -5.8% to US$77.20/bbl) — reports of rising Middle Eastern exports and change in Israel's government
+15. Gold +1.3% to US$3,731/oz (rebounded from steepest one-day decline since September)
+16. Copper +1.6%, aluminium -0.6%
+17. International Data: UK GDP flat Oct (below expectations), 3-month +0.6%, industrial production +0.3%, manufacturing -0.4%, yr: industrial +1.8%, manufacturing +3.6%
+18. Domestic: MYEFO released
+
+This is a lot — I need to be selective but comprehensive for the key themes. Let me write it out.
+
+**Checking Eisenkot/Netanyahu reference:**
+The original says "Eisenkot replacing Netanyahu following a 58–50 parliamentary confidence vote." These are Israeli political figures. The rule about Japanese public figures (rule 8) applies to Japanese people. For Israeli figures, I should use the romanized names as given, or transliterate to katakana. Since these are not Japanese public figures, I'll use katakana transliteration: アイゼンコット、ネタニヤフ.
+
+Actually rule 8 says "人名は原文のローマ字表記を音訳しない" — wait, this says NOT to phonetically transliterate. But this applies specifically to Japanese public figures where the correct kanji should be used. For non-Japanese figures like Israeli politicians, standard katakana transliteration is appropriate. Let me re-read rule 8: "人名は原文のローマ字表記を音訳しない。原文のローマ字表記そのものが誤記の場合がある（例: 原文 "Prime Minister Takaishi" は誤記で、正しい表記は「高市」）。日本の公人は、ローマ字から機械的に音を起こすのではなく、正式な日本語表記（漢字）に直して書く。正式表記を確信を持って確定できない場合は、氏名を書かず役職のみ（例:「首相」）とする。"
+
+This rule specifically applies to Japanese public figures. For Israeli politicians, standard katakana is fine. Netanyahu = ネタニヤフ, Eisenkot = アイゼンコット (or エイゼンコット). Actually I'll just refer to "イスラエルの政権交代" without naming individuals to keep it simple and avoid potential errors.
+
+Now let me write the complete JSON output:
+
+```json
+{
+  "date_jst": "2026-12-14",
+  "headline": "原油急落と中銀週",
+  "alert": "Brent 6%安",
+  "themes": [
+    {
+      "icon": "oil",
+      "title": "原油急落、8月来の安値水準へ",
+      "desc": "Brent6%安、WTI5.8%安に急落\n中東輸出増とイスラエル政権交代が背景",
+      "impact": "原油安・リスクオフ",
+      "impact_dir": "down"
+    },
+    {
+      "icon": "bank",
+      "title": "中銀3行が今週利上げ予定",
+      "desc": "BoJ・ECB・BoEが今週利上げへ\nBoEとECBは各25bp利上げ予想",
+      "impact": "利上げ観測継続",
+      "impact_dir": "flat"
+    },
+    {
+      "icon": "market",
+      "title": "アジア株急落、ASX最大下落",
+      "desc": "ASXは3月初旬来最大の2.4%下落\n日経3.8%安、コスピは5.4%急落",
+      "impact": "株安・債券高",
+      "impact_dir": "down"
+    }
+  ],
+  "pairs_image": [
+    {
+      "pair": "USD/JPY",
+      "dir": "down",
+      "label": "円高進行",
+      "reason": "円は対ドルで0.2%上昇、DXY0.2%安の105.51",
+      "badge": "BOJ HIKE"
+    },
+    {
+      "pair": "XAU/USD",
+      "dir": "up",
+      "label": "金反発",
+      "reason": "前日の大幅下落後に1.3%反発、3,731ドル",
+      "badge": "GOLD REBOUND"
+    },
+    {
+      "pair": "AUD/USD",
+      "dir": "up",
+      "label": "豪ドル回復",
+      "reason": "豪ドルは対ドルで0.3%上昇、DXY0.2%安",
+      "badge": "DXY EASING"
+    }
+  ],
+  "events": [
+    {
+      "src_time": "8:30",
+      "country": "NZ",
+      "event": "ビジネスNZ PSI 11月",
+      "exp": "-",
+      "prev": "51.7pts"
+    },
+    {
+      "src_time": "8:45",
+      "country": "NZ",
+      "event": "カード支出 11月",
+      "exp": "-",
+      "prev": "-1.2%"
+    },
+    {
+      "src_time": "10:50",
+      "country": "JP",
+      "event": "日銀短観 大企業製造業 Q4",
+      "exp": "26pts",
+      "prev": "24pts"
+    },
+    {
+      "src_time": "11:01",
+      "country": "GB",
+      "event": "ライトムーブ住宅価格 12月",
+      "exp": "-",
+      "prev": "-1.8%"
+    },
+    {
+      "src_time": "15:30",
+      "country": "JP",
+      "event": "鉱工業生産 10月確報",
+      "exp": "-",
+      "prev": "-1.6%"
+    },
+    {
+      "src_time": "0:30",
+      "country": "CA",
+      "event": "CPI 11月（前月比）",
+      "exp": "-0.4%",
+      "prev": "0.2%"
+    },
+    {
+      "src_time": "0:30",
+      "country": "CA",
+      "event": "CPI 11月（前年比）",
+      "exp": "2.6%",
+      "prev": "3.1%"
+    }
+  ],
+  "report_md": "# 2026年12月
