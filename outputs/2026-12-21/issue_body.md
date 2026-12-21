@@ -1,9 +1,12 @@
-> [!WARNING]
-> 7:40〜8:40 JST（20分おき）の全試行で当日のMorning Reportを確認できませんでした。
+> [!CAUTION]
+> fetch_westpac.py が exit code 4 で失敗しました。
 
-考えられる理由: 豪州の祝日 / 発行遅延 / サイト構造の変更。
+```
+[fetch_westpac] open topic page: https://www.westpaciq.com.au/topic.morningreport
+[fetch_westpac] anchors on topic page: 3
+[fetch_westpac] morning report candidates: 0
+[fetch_westpac] debug saved: sources/2026-12-21/debug_topic.html
+[fetch_westpac] 候補ゼロ。サイト構造が変わった可能性（debug_topic.htmlを確認）
+```
 
-対応:
-- 祝日・休刊の場合: このIssueをCloseしてください（本日の配信はありません）。
-- 発行が遅れているだけの場合: ActionsのRun workflowから手動で再実行できます。
-- 連日発生する場合: `sources/` のdebugファイルを添えてClaude Codeに調査を依頼してください。
+`sources/` 配下のdebugファイルとこのログを添えてClaude Codeに調査を依頼してください。
